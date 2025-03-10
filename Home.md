@@ -3,7 +3,7 @@
 ## Descrição do Projeto
 Este projeto visa desenvolver um software para **transcrição, organização e consulta de Fichas de Informação de Segurança de Produtos Químicos (FISPQs)**. O objetivo é facilitar o acesso a essas informações essenciais, garantindo maior segurança no manuseio, armazenamento e descarte de substâncias químicas.
 
-
+![CANVAS STOC-FISPQ](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/CANVAS.PNG)
 
 ## Membros do Grupo
 
