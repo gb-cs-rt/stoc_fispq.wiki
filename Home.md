@@ -12,9 +12,6 @@ Atualmente, muitas empresas enfrentam dificuldades na **organização e acesso r
 ## Objetivo
 Criar uma ferramenta eficiente que automatize a leitura, extração e organização das FISPQs, garantindo um **tempo de resposta rápido (menos de 10 segundos)** e acesso intuitivo para os usuários. O software proporcionará **segurança, conformidade regulatória e otimização da gestão documental**, contribuindo para a prevenção de acidentes e a proteção ambiental.
 
-## CANVAS de desenvolvimento do projeto
-![CANVAS STOC-FISPQ](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/CANVAS.PNG)
-
 ## Membros do Grupo
 
 > Cauan Sousa - 24.124.084-5
