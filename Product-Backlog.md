@@ -12,3 +12,4 @@
 | História | Dado | Quando | Então |
 |--|--|--|--|
 | HU01 | Que o Gestor esteja logado | O Gestor clicar em "Adicionar Nova FISPQ" | O sistema iniciará o formulário de adição de nova ficha |
+| HU02 | Que o funcionário esteja logado | O funcionário abrir a Home page | O sistema exibirá uma lista de fichas de produtos químicos |
