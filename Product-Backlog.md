@@ -12,4 +12,8 @@
 | História | Dado | Quando | Então |
 |--|--|--|--|
 | HU01 | Que o Gestor esteja logado | O Gestor clicar em "Adicionar Nova FISPQ" | O sistema iniciará o formulário de adição de nova ficha |
-| HU02 | Que o funcionário esteja logado | O funcionário abrir a Home page | O sistema exibirá uma lista de fichas de produtos químicos |
+| HU02 | Que o funcionário esteja logado | O funcionário abrir a Home page e selecionar uma substância | O sistema exibirá as informações de segurança da substância selecionada |
+| HU03 | Que o Gestor deseja se cadastrar | O Gestor clicar em "Cadastrar Novo Gestor" | O sistema iniciará o formulário de cadastro de um novo gestor |
+| HU04 | Que o funcionário deseja se cadastrar | O funcionário clicar em "Cadastrar Novo funcionário" | O sistema iniciará o formulário de cadastro de um novo funcionário |
+| HU05 | Que o funcionário esteja logado | O funcionário insere o nome da substância na barra de pesquisa | O sistema exibirá as substâncias encontradas com este nome, se houver  |
+| HU06 | Que o funcionário esteja logado | O funcionário abrir a home page | O sistema exibirá as substâncias ordenadas por ordem alfabética  |
