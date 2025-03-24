@@ -13,13 +13,13 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Média | Funcionário e Gestor | 2 |
+|  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-| Média |  |  |
-|  |  | Total =  |
+| Média | Criar Funcionário/Gestor | 2 |
+|  |  | Total = 2 |
 
 ## UC02: Identificar-se
 | Tipo de interação | Descrição | Valor | 
@@ -35,12 +35,12 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
+| Média | Funcionário e Gestor | 2 |
 |  |  | Total =  |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
+| Simples | Identificar Funcionário/Gestor |  |
 |  |  | Total =  |
 
 ## UC03: Visualizar lista de produtos químicos
@@ -57,13 +57,13 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Média | Funcionário, Gestor e FISPQ | 2 |
+|  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Ler FISPQ's do Banco de Dados | 1 |
+|  |  | Total = 1 |
 
 ## UC04: Buscar por nome de produto químico
 | Tipo de interação | Descrição | Valor | 
@@ -79,13 +79,13 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Funcionário | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Recuperar FISPQ do Banco de Dados | 1 |
+|  |  | Total = 1 |
 
 ## UC05: Selecionar categoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
@@ -101,13 +101,13 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Funcionário | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Recuperar categoria de informação do Banco de Dados | 1 |
+|  |  | Total = 1 |
 
 ## UC06: Selecionar subcategoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
@@ -123,13 +123,13 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Funcionário | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Recuperar subcategoria de informação do Banco de Dados | 1 |
+|  |  | Total = 1 |
 
 ## UC07: Cadastrar nova FISPQ
 | Tipo de interação | Descrição | Valor | 
@@ -145,13 +145,13 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Simples | Gestor | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-|  |  |  |
-|  |  | Total =  |
+| Complexa | Inserir e/ou atualizar nova FISPQ | 3 |
+|  |  | Total = 3 |
 
 ## Estimativas baseadas em PUC
 | Casos de uso | Tipo de interação | Regas de negócio | Entidades | Tipos de manipulação | Total de PNAs | Coeficiente | PA | DA | PUC | Total PUC |
