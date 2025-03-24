@@ -11,6 +11,11 @@
 | Simples | RN01 - Somente usuários cadastrados como Gestores possuem permissão de inserir novas FISPQ's | 1 |
 |  |  | Total = 1 |
 
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
+
 ## UC02: Identificar-se
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
@@ -22,6 +27,11 @@
 |--|--|--|
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
+
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
 
 ## UC03: Visualizar lista de produtos químicos
 | Tipo de interação | Descrição | Valor | 
@@ -35,6 +45,11 @@
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
 
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
+
 ## UC04: Buscar por nome de produto químico
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
@@ -46,6 +61,11 @@
 |--|--|--|
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
+
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
 
 ## UC05: Selecionar categoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
@@ -59,6 +79,11 @@
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
 
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
+
 ## UC06: Selecionar subcategoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
@@ -71,6 +96,11 @@
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
 
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
+
 ## UC07: Cadastrar nova FISPQ
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
@@ -82,6 +112,11 @@
 |--|--|--|
 | Média | RN01 - Somente usuários cadastrados como Gestores possuem permissão de inserir novas FISPQ's<br>RN02 - O sistema só deve aceitar FISPQ's correspondentes com a norma vigente | 2 |
 |  |  | Total = 2 |
+
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
 
 ## Estimativas baseadas em PUC
 | Casos de uso | Tipo de interação | Regas de negócio | Entidades | Tipos de manipulação | Total de PNAs | Coeficiente | PA | DA | PUC | Total PUC |
