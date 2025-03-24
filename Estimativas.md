@@ -11,9 +11,14 @@
 | Simples | RN01 - Somente usuários cadastrados como Gestores possuem permissão de inserir novas FISPQ's | 1 |
 |  |  | Total = 1 |
 
-| Tipo de manipulação de dados | Descrição | Valor | 
+| Entidades | Descrição | Valor | 
 |--|--|--|
 |  |  |  |
+|  |  | Total =  |
+
+| Tipo de manipulação de dados | Descrição | Valor | 
+|--|--|--|
+| Média |  |  |
 |  |  | Total =  |
 
 ## UC02: Identificar-se
@@ -27,6 +32,11 @@
 |--|--|--|
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
+
+| Entidades | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
@@ -45,6 +55,11 @@
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
 
+| Entidades | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
+
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 |  |  |  |
@@ -61,6 +76,11 @@
 |--|--|--|
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
+
+| Entidades | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
@@ -79,6 +99,11 @@
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
 
+| Entidades | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
+
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 |  |  |  |
@@ -96,6 +121,11 @@
 | Simples | RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema | 1 |
 |  |  | Total = 1 |
 
+| Entidades | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
+
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 |  |  |  |
@@ -112,6 +142,11 @@
 |--|--|--|
 | Média | RN01 - Somente usuários cadastrados como Gestores possuem permissão de inserir novas FISPQ's<br>RN02 - O sistema só deve aceitar FISPQ's correspondentes com a norma vigente | 2 |
 |  |  | Total = 2 |
+
+| Entidades | Descrição | Valor | 
+|--|--|--|
+|  |  |  |
+|  |  | Total =  |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
