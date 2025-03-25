@@ -156,11 +156,11 @@
 ## Estimativas baseadas em PUC
 | Casos de uso | Tipo de interação | Regas de negócio | Entidades | Tipos de manipulação | Total de PNAs | Coeficiente | PA | DA | PUC | Total PUC |
 |--|--|--|--|--|--|--|--|--|--|--|
-| UC01: Cadastrar-se |  |  |  |  |  | 1 |  |  |  |  |
-| UC02: Identificar-se |  |  |  |  |  | 1 |  |  |  |  |
-| UC03: Visualizar lista de produtos químicos |  |  |  |  |  | 1 |  |  |  |  |
-| UC04: Buscar por nome de produto químico |  |  |  |  |  | 1 |  |  |  |  |
+| UC01: Cadastrar-se | Média e Complexa | Simples | Média | Média |  | 1 |  | 18 | 20h/puc |  |
+| UC02: Identificar-se | Média e Complexa | Simples | Média | Simples |  | 1 |  | 18 | 20h/puc |  |
+| UC03: Visualizar lista de produtos químicos | Média e Complexa | Simples | Média | Simples |  | 1 |  | 18 | 20h/puc |  |
+| UC04: Buscar por nome de produto químico | Média e Complexa | Simples | Simples | Simples |  | 1 |  | 18 | 20h/puc |  |
 | UC05: Selecionar categoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 20h/puc | 4,5 |
 | UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 20h/puc | 4,5 |
-| UC07: Cadastrar nova FISPQ |  |  |  |  |  | 1 |  |  |  |  |
+| UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Simples | Complexa |  | 1 |  | 18 | 20h/puc |  |
 
