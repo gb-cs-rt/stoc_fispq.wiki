@@ -158,9 +158,9 @@
 |--|--|--|--|--|--|--|--|--|--|--|
 | UC01: Cadastrar-se | Média e Complexa | Simples | Média | Média | 10 | 1 |  | 18 | 20h/puc |  |
 | UC02: Identificar-se | Média e Complexa | Simples | Média | Simples | 9 | 1 |  | 18 | 20h/puc |  |
-| UC03: Visualizar lista de produtos químicos | Média e Complexa | Simples | Média | Simples |  | 1 |  | 18 | 20h/puc |  |
-| UC04: Buscar por nome de produto químico | Média e Complexa | Simples | Simples | Simples |  | 1 |  | 18 | 20h/puc |  |
+| UC03: Visualizar lista de produtos químicos | Média e Complexa | Simples | Média | Simples | 9 | 1 |  | 18 | 20h/puc |  |
+| UC04: Buscar por nome de produto químico | Média e Complexa | Simples | Simples | Simples | 8 | 1 |  | 18 | 20h/puc |  |
 | UC05: Selecionar categoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 20h/puc | 4,5 |
 | UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 20h/puc | 4,5 |
-| UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Simples | Complexa |  | 1 |  | 18 | 20h/puc |  |
+| UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Simples | Complexa | 11 | 1 |  | 18 | 20h/puc |  |
 
