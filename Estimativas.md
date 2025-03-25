@@ -36,12 +36,12 @@
 | Entidades | Descrição | Valor | 
 |--|--|--|
 | Média | Funcionário e Gestor | 2 |
-|  |  | Total =  |
+|  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 | Simples | Identificar Funcionário/Gestor |  |
-|  |  | Total =  |
+|  |  | Total = 1 |
 
 ## UC03: Visualizar lista de produtos químicos
 | Tipo de interação | Descrição | Valor | 
