@@ -40,7 +40,7 @@
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
-| Simples | Identificar Funcionário/Gestor |  |
+| Simples | Identificar Funcionário/Gestor | 1 |
 |  |  | Total = 1 |
 
 ## UC03: Visualizar lista de produtos químicos
