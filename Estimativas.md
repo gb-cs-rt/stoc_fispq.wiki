@@ -163,31 +163,3 @@
 | UC05: Selecionar categoria de informação desejada | Média e Complexa | Simples | Média | Simples | 8 | 1 |  | 18 | 20h/puc |  |
 | UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 8 | 1 |  | 18 | 20h/puc |  |
 | UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Simples | Complexa | 11 | 1 |  | 18 | 20h/puc |  |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Requisitos Não Funcionais
-| ID | Descrição do Requisito |
-|--|--|
-| RNF01 | O Gestor/Funcionário deve se autenticar com login e senha para consultar as FISPQ|
-| RNF02 | O sistema somente deve permitir que o Gestor cadastre novas funcionários |
-| RNF03 | O sistema somente deve permitir que o Gestor cadastre novas FISPQ |
-| RNF04 | Todas as telas devem ser carregadas em até 2 segundos |
-| RNF05 | O sistema deve estar disponível 24/7 |
-| RNF06 | O sistema deve permitir o cadastro de muitas fichas |
-
