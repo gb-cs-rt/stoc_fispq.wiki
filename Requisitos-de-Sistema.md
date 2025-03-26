@@ -1,11 +1,3 @@
-## Requisitos Funcionais ##
-| ID  | Descrição do Requisito |
-| ------------- | ------------- |
-| RF01 | Registro de administrador e usuário comum |
-| RF02 | Cadastro de nova ficha |
-| RF03 | Consulta à informações de segurança |
-| RF04 | Busca de informação pelo nome do produto |
-
 ## Requisitos Não Funcionais
 | ID | Descrição do Requisito |
 |--|--|
