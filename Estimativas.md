@@ -163,4 +163,4 @@
 | UC05: Selecionar categoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 20h/puc | 4,5 |
 | UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 20h/puc | 4,5 |
 | UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Média | Complexa | 12 | 1 | 12 | 18 | 20h/puc | 6 |
-|  |  |  |  |  | |  |  |  |  | Total PUC = 33,5 |
+| Total PUC |  |  |  |  | |  |  |  |  |   33,5 |
