@@ -1,1 +1,1 @@
-a
+![image](https://github.com/gb-cs-rt/stoc_fispq/blob/main/diagrama_casos_de_uso.png)
