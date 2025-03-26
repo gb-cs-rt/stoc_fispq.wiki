@@ -155,7 +155,7 @@
 
 ## Estimativas baseadas em PUC
 | Casos de uso | Tipo de interação | Regas de negócio | Entidades | Tipos de manipulação | Total de PNAs | Coeficiente | PA | DA | PUC |
-|--|--|--|--|--|--|--|--|--|--|--|
+|--|--|--|--|--|--|--|--|--|--|
 | UC01: Cadastrar-se | Média e Complexa | Simples | Média | Média | 10 | 1 | 10 | 18 | 5 |
 | UC02: Identificar-se | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 4,5 |
 | UC03: Visualizar lista de produtos químicos | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 4,5 |
