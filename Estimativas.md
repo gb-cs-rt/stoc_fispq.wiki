@@ -183,6 +183,7 @@
 
 ## Requisitos Não Funcionais
 | ID | Descrição do Requisito |
+|--|--|
 | RNF01 | O Gestor/Funcionário deve se autenticar com login e senha para consultar as FISPQ|
 | RNF02 | O sistema somente deve permitir que o Gestor cadastre novas funcionários |
 | RNF03 | O sistema somente deve permitir que o Gestor cadastre novas FISPQ |
