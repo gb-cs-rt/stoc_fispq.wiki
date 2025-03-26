@@ -164,3 +164,12 @@
 | UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 20h/puc | 4,5 |
 | UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Média | Complexa | 12 | 1 | 12 | 18 | 20h/puc | 6 |
 | Total PUC |  |  |  |  | |  |  |  |  |   33,5 |
+
+# Estimativa de Prazo
+### 670 horas
+### 21 dias
+
+# Estimativa de Custo
+Total de PUC x 20h/PUC = 670h<br>
+670h x R$70/h = 46.900,00
+### Custo total: R$ 46.900,00
