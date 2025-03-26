@@ -15,6 +15,9 @@
 | RNF04 | Todas as telas devem ser carregadas em até 2 segundos |
 | RNF05 | O sistema deve estar disponível 24/7 |
 | RNF06 | O sistema deve permitir o cadastro de muitas fichas |
+| RNF07 | O sistema deve ser implementado utilizando o linguagem Python |
+| RNF08 | O sistema deve utilizar o modelo de linguagem natural Llama e o modelo de transcrição de imagem Tesseract |
+| RNF09 | As informações do sistema devem ser armazenadas no Banco de Dados (Firebase) |
 
 
 ## Stakeholders ##
