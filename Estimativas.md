@@ -79,8 +79,8 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Simples | Funcionário | 1 |
-|  |  | Total = 1 |
+| Média | Funcionário, Gestor e FISPQ  | 2 |
+|  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
@@ -101,8 +101,8 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Simples | Funcionário | 1 |
-|  |  | Total = 1 |
+| Média | Funcionário, Gestor e FISPQ | 2 |
+|  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
@@ -123,8 +123,8 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Simples | Funcionário | 1 |
-|  |  | Total = 1 |
+| Média | Funcionário, Gestor e FISPQ | 2 |
+|  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
