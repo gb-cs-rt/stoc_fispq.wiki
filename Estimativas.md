@@ -145,7 +145,7 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média| Gestor, FISPQ | 2 |
+| Média| Gestor e FISPQ | 2 |
 |  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
