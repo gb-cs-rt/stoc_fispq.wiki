@@ -164,3 +164,25 @@
 | UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 8 | 1 |  | 18 | 20h/puc |  |
 | UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Simples | Complexa | 11 | 1 |  | 18 | 20h/puc |  |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Requisitos Não Funcionais
+| ID | Descrição do Requisito |
+|--|--|
+|--|--|
+|--|--|
