@@ -166,10 +166,13 @@
 | Total PUC |  |  |  |  | |  |  |  |  |   33,5 |
 
 # Estimativa de Prazo
-### 670 horas
-### 21 dias
+### A produtividade média da empresa é de 20 horas/PUC
+### Total de PUC: 33,5
+### Total de horas utilizadas: 33,5 x 20 = 670h
+### Equipe de 4 pessoas
+### Jornada de 8 horas diárias
+### Total de dias utilizados: (670 / 4) / 8 = 21 dias
 
 # Estimativa de Custo
-Total de PUC x 20h/PUC = 670h<br>
-670h x R$70/h = 46.900,00
-### Custo total: R$ 46.900,00
+### Valor Hora de trabalho: R$70,00 
+### Custo total: 670h x R$70 = 46.900,00
