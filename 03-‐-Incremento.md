@@ -113,3 +113,12 @@
 | Fluxo Principal | 1. O gestor acessa a tela de cadastro de FISPQ.<br>2. O sistema solicita as informações necessárias (produto, categoria, segurança, etc.).<br>3. O gestor preenche os dados e confirma.<br>4. O sistema valida as informações e armazena a nova FISPQ.<br>5. O sistema exibe uma mensagem de sucesso. |
 | Fluxo Alternativo | 3a. Se os dados estiverem incompletos, o sistema exibe uma mensagem de erro e solicita correção. |
 | Fluxo de Exceção | 4a. Se houver erro no cadastro, o sistema informa o usuário e não finaliza a operação. |
+
+## Especificação das Regras de Negócio
+
+#### RN01 – Somente usuários cadastrados como Gestores possuem permissão de inserir novas FISPQ’s no sistema.
+
+#### RN02 – O sistema só deve aceitar FISPQ’s correspondentes com a norma vigente.
+
+#### RN03 - Para consultar informações de segurança, o usuário deve estar logado no sistema
+
