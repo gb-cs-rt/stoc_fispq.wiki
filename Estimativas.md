@@ -145,8 +145,8 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Simples | Gestor | 1 |
-|  |  | Total = 1 |
+| Média| Gestor, FISPQ | 2 |
+|  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
@@ -162,4 +162,4 @@
 | UC04: Buscar por nome de produto químico | Média e Complexa | Simples | Simples | Simples | 8 | 1 |  | 18 | 20h/puc |  |
 | UC05: Selecionar categoria de informação desejada | Média e Complexa | Simples | Média | Simples | 8 | 1 |  | 18 | 20h/puc |  |
 | UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 8 | 1 |  | 18 | 20h/puc |  |
-| UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Simples | Complexa | 11 | 1 |  | 18 | 20h/puc |  |
+| UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Média | Complexa | 11 | 1 |  | 18 | 20h/puc |  |
