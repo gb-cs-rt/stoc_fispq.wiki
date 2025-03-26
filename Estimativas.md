@@ -175,4 +175,4 @@
 
 # Estimativa de Custo
 ### Valor Hora de trabalho: R$70,00 
-### Custo total: 670 x 70 = 46.900,00
+### Custo total: 670 x 70 = R$46.900,00
