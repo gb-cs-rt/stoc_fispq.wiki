@@ -11,7 +11,6 @@
 | RNF08 | O sistema deve utilizar o modelo de linguagem natural Llama e o modelo de transcrição de imagem Tesseract. |
 | RNF09 | As informações do sistema devem ser armazenadas no banco de dados Google Firebase. |
 
-
 ## Stakeholders ##
 - <u>Funcionários de chão de fábrica</u>
 - <u>Empresas que compram/utilizam produtos químicos</u>
