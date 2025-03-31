@@ -4,13 +4,13 @@
 
 | Identificador | Descrição | Fonte |
 |--|--|--|
-| RISK01 |  |  |
-| RISK02 |  |  |
-| RISK03 |  |  |
-| RISK04 |  |  |
-| RISK05 |  |  |
-| RISK06 |  |  |
-| RISK07 |  |  |
+| RISK01 | Desmotivação/Desfalque da equipe | Pessoa - Equipe |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Pessoa - Equipe |
+| RISK03 | Não se adequar a como o mercado está funcionando | Pessoa - Mercado |
+| RISK04 | Custos elevados | Projeto - Orçamento |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Projeto - Processo |
+| RISK06 | Processo de desenvolvimento demorado | Projeto - Cronograma |
+| RISK07 | Indispo |  |
 | RISK08 |  |  |
 | RISK09 |  |  |
 
