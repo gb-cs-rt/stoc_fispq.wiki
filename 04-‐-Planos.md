@@ -30,7 +30,7 @@
 
 ## Plano de Mitigação de Riscos
 
-| Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (probabilidade) | 
+| Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (Impacto) | 
 |--|--|--|--|
 | RISK01 | Desmotivação/Desfalque da equipe |  |  |
 | RISK02 | Empresa optar pelo método tradicional que já usam |  |  |
