@@ -48,13 +48,13 @@
 |--|--|--|
 | RISK01 | Desmotivação/Desfalque da equipe | Substituir parte da equipe |
 | RISK02 | Empresa optar pelo método tradicional que já usam | Desistir da empresa |
-| RISK03 | Não se adequar a como o mercado está funcionando | Ajustar a estratégia com base em novas demandas e tendências emergentes |
-| RISK04 | Custos elevados | Reduzir escopo do projeto e priorizar funcionalidades essenciais |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Parceria com consultores externos para suporte pontual |
-| RISK06 | Processo de desenvolvimento demorado | Reorganizar cronograma e alocar mais recursos para as áreas críticas |
-| RISK07 | Indisponibilidade de componentes | Substituir por alternativas equivalentes ou redesenhar a arquitetura do software |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software | Desenvolver um módulo separado de acessibilidade para implementação posterior |
-| RISK09 | Funcionário não ter facilidade com tecnologia | Criar suporte técnico dedicado e canais de atendimento para dúvidas |
+| RISK03 | Não se adequar a como o mercado está funcionando |  |
+| RISK04 | Custos elevados |  |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa |  |
+| RISK06 | Processo de desenvolvimento demorado |  |
+| RISK07 | Indisponibilidade de componentes |  |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software |  |
+| RISK09 | Funcionário não ter facilidade com tecnologia |  |
 
 ## Monitoramento de Riscos
 
