@@ -32,15 +32,15 @@
 
 | Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (probabilidade) | 
 |--|--|--|--|
-| RISK01 |  |  |  |
-| RISK02 |  |  |  |
-| RISK03 |  |  |  |
-| RISK04 |  |  |  |
-| RISK05 |  |  |  |
-| RISK06 |  |  |  |
-| RISK07 |  |  |  |
-| RISK08 |  |  |  |
-| RISK09 |  |  |  |
+| RISK01 | Desmotivação/Desfalque da equipe |  |  |
+| RISK02 | Empresa optar pelo método tradicional que já usam |  |  |
+| RISK03 | Não se adequar a como o mercado está funcionando |  |  |
+| RISK04 | Custos elevados |  |  |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa |  |  |
+| RISK06 | Processo de desenvolvimento demorado |  |  |
+| RISK07 | Indisponibilidade de componentes |  |  |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software |  |  |
+| RISK09 | Funcionário não ter facilidade com tecnologia |  |  |
 
 ## Plano de Contingência de Riscos
 
