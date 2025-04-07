@@ -194,10 +194,10 @@
 ### Total de horas utilizadas: (33,5 x 20) x 1,2 = 804h
 ### Equipe de 4 pessoas
 ### Jornada de 8 horas diárias
-### Reunião de Kickoff: 1 dia
-### Reunião de Planejamento: 1 dia
+### Reunião de Kickoff: 1 dia = 32h
+### Reunião de Planejamento: 1 dia = 32h 
 ### Total de dias utilizados: ((804/ 4) / 8) + 1 + 1 = 27 dias 
 
 # Estimativa de Custo
 ### Valor Hora de trabalho: R$70,00 
-### Custo total: 804 x 70 = R$56.280,00
+### Custo total: 804 x 70 = R$58.240,00
