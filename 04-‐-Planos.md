@@ -49,7 +49,7 @@
 | RISK01 | Desmotivação/Desfalque da equipe | Substituir a equipe |
 | RISK02 | Empresa optar pelo método tradicional que já usam | Mudar de empresa |
 | RISK03 | Não se adequar a como o mercado está funcionando | Mudar todo o sistema |
-| RISK04 | Custos elevados | Sonegar |
+| RISK04 | Custos elevados | - |
 | RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Contratar nossos próprios especialistas |
 | RISK06 | Processo de desenvolvimento demorado | Refazer todo o planjemaneto |
 | RISK07 | Indisponibilidade de componentes | Esperar |
