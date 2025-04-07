@@ -190,11 +190,12 @@
 # Estimativa de Prazo
 ### A produtividade média da empresa é de 20 horas/PUC
 ### Total de PUC: 33,5
-### Total de horas utilizadas: 33,5 x 20 = 670h
+### 20% a mais de horas pelos riscos
+### Total de horas utilizadas: (33,5 x 20) x 1,2 = 804h
 ### Equipe de 4 pessoas
 ### Jornada de 8 horas diárias
-### Total de dias utilizados: (670 / 4) / 8 = 21 dias
+### Total de dias utilizados: (804/ 4) / 8 = 25 dias
 
 # Estimativa de Custo
 ### Valor Hora de trabalho: R$70,00 
-### Custo total: 670 x 70 = R$46.900,00
+### Custo total: 804 x 70 = R$56.280,00
