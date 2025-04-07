@@ -72,3 +72,6 @@
 
 # Cronograma
 ![cronograma](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/cronograma.png?raw=true)
+
+# Quadro Kanban
+![kanban](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/kanban.png?raw=true)
