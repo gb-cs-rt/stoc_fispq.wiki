@@ -69,3 +69,6 @@
 | RISK07 | Indisponibilidade de componentes | Identificar fornecedores alternativos e manter um estoque mínimo de segurança | Ajustar cronograma/esperar reposição | Sob Observação |
 | RISK08 | Empresa não disponibilizar acessibilidade para o software | Incentivar a importância da acessibilidade, seguir boas práticas e criar versão acessível | Mudar de empresa | Em Avaliação |
 | RISK09 | Funcionário não ter facilidade com tecnologia | Oferecer treinamentos, guias simplificados, interface intuitiva e suporte técnico | Substituir o funcionário | Monitorado |
+
+# Cronograma
+![cronograma](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/cronograma.png?raw=true)
