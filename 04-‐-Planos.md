@@ -44,28 +44,28 @@
 
 ## Plano de Contingência de Riscos
 
-| Identificador | Descrição do Risco | Ação de Contingência |
-|--|--|--|
-| RISK01 | Desmotivação/Desfalque da equipe | Substituir a equipe |
-| RISK02 | Empresa optar pelo método tradicional que já usam | Mudar de empresa |
-| RISK03 | Não se adequar a como o mercado está funcionando | Mudar todo o sistema |
-| RISK04 | Custos elevados | - |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Contratar nossos próprios especialistas |
-| RISK06 | Processo de desenvolvimento demorado | Refazer todo o planjemaneto |
-| RISK07 | Indisponibilidade de componentes | Esperar |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software | Mudar de empresa |
-| RISK09 | Funcionário não ter facilidade com tecnologia | Substituir funcionário |
+| Identificador | Descrição do Risco                                                   | Ação de Contingência                                                                                         |
+|---------------|----------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| RISK01       | Desmotivação/Desfalque da equipe                                      | Estabelecer plano de comunicação para crises, realocar recursos e acionar contratações temporárias            |
+| RISK02       | Empresa optar pelo método tradicional que já usam                     | Revisar estratégia de comunicação, realizar reuniões de alinhamento e ajustar a abordagem de marketing         |
+| RISK03       | Não se adequar a como o mercado está funcionando                        | Realizar análises de mercado contínuas, ajustar funcionalidades do produto e buscar parcerias estratégicas     |
+| RISK04       | Custos elevados                                                       | Reavaliar o orçamento, identificar cortes de custos não essenciais e buscar fontes de financiamento alternativas|
+| RISK05       | Ausência de especialistas de Produtos Químicos na empresa             | Contratar consultoria emergencial, firmar parcerias com instituições de ensino e acelerar a capacitação interna|
+| RISK06       | Processo de desenvolvimento demorado                                  | Reajustar o cronograma, reforçar a equipe e, se necessário, contratar consultoria externa para suporte técnico  |
+| RISK07       | Indisponibilidade de componentes                                      | Identificar fornecedores alternativos com urgência e planejar compras antecipadas para garantir estoque mínimo    |
+| RISK08       | Empresa não disponibilizar acessibilidade para o software             | Desenvolver uma versão simplificada e acessível, além de buscar parcerias para promover a acessibilidade         |
+| RISK09       | Funcionário não ter facilidade com tecnologia                           | Implementar suporte intensivo, ampliar treinamentos e oferecer orientação personalizada em momentos críticos    |
 
-## Monitoramento de Riscos
+### Monitoramento de Riscos
 
-| Identificador | Descrição do Risco | Mitigação | Contingência | Status |
-|--|--|--|--|--|
-| RISK01 | Desmotivação/Desfalque da equipe |  |  |  |
-| RISK02 | Empresa optar pelo método tradicional que já usam |  |  |  |  |
-| RISK03 | Não se adequar a como o mercado está funcionando |  |  |  |  |
-| RISK04 | Custos elevados |  |  |  |  |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa |  |  |  |  |
-| RISK06 | Processo de desenvolvimento demorado |  |  |  |  |
-| RISK07 | Indisponibilidade de componentes |  |  |  |  |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software |  |  |  |  |
-| RISK09 | Funcionário não ter facilidade com tecnologia |  |  |  |  |
+| Identificador | Descrição do Risco                                                   | Mitigação                                                        | Contingência                                                                                   | Status            |
+|---------------|----------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-------------------|
+| RISK01       | Desmotivação/Desfalque da equipe                                      | Benefícios, reconhecimento e incentivos                          | Plano de realocação e contratação temporária                                                   | Em monitoramento  |
+| RISK02       | Empresa optar pelo método tradicional que já usam                     | Demonstração de cases de sucesso e treinamentos contínuos           | Reforço na comunicação e reuniões de alinhamento                                               | Monitorado        |
+| RISK03       | Não se adequar a como o mercado está funcionando                        | Monitoramento de tendências e coleta de feedback dos clientes       | Ajustes rápidos nas funcionalidades do produto                                                 | Monitorado        |
+| RISK04       | Custos elevados                                                       | Parcerias estratégicas e otimização de processos                   | Revisão orçamentária e cortes de despesas não essenciais                                        | Crítico           |
+| RISK05       | Ausência de especialistas de Produtos Químicos na empresa             | Consultoria externa e capacitação interna                          | Contratação emergencial de especialistas externos                                              | Monitorado        |
+| RISK06       | Processo de desenvolvimento demorado                                  | Metodologias ágeis e entregas incrementais                         | Reajuste do cronograma e reforço da equipe                                                       | Em andamento      |
+| RISK07       | Indisponibilidade de componentes                                      | Estoque mínimo de segurança e diversificação de fornecedores         | Contato imediato com fornecedores alternativos                                                 | Monitorado        |
+| RISK008      | Empresa não disponibilizar acessibilidade para o software             | Adoção de boas práticas de acessibilidade                           | Desenvolvimento de versão acessível e ajustes emergenciais                                      | Em avaliação      |
+| RISK09       | Funcionário não ter facilidade com tecnologia                           | Treinamentos constantes e suporte técnico dedicado                 | Suporte intensivo e orientação personalizada                                                   | Em monitoramento  |
