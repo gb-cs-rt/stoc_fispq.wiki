@@ -60,12 +60,12 @@
 
 | Identificador | Descrição do Risco | Mitigação | Contingência | Status |
 |--|--|--|--|--|
-| RISK01 | Desmotivação/Desfalque da equipe |  |  |  |
-| RISK02 | Empresa optar pelo método tradicional que já usam |  |  |  |  |
-| RISK03 | Não se adequar a como o mercado está funcionando |  |  |  |  |
-| RISK04 | Custos elevados |  |  |  |  |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa |  |  |  |  |
-| RISK06 | Processo de desenvolvimento demorado |  |  |  |  |
-| RISK07 | Indisponibilidade de componentes |  |  |  |  |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software |  |  |  |  |
-| RISK09 | Funcionário não ter facilidade com tecnologia |  |  |  |  |
+| RISK01 | Desmotivação/Desfalque da equipe | Oferecer bons benefícios, reconhecimento e incentivo | Substituir a equipe | Monitorado |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Comprovar eficiência com demonstrações, cases de sucesso e suporte contínuo | Mudar de empresa | Em Progresso |
+| RISK03 | Não se adequar a como o mercado está funcionando | Monitoramento de tendências, coleta de feedback e adaptação ágil do produto | Mudar todo o sistema | Em Avaliação |
+| RISK04 | Custos elevados | Buscar alternativas econômicas, parcerias estratégicas e otimização de processos | Sem ação definida | Crítico |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Consultoria externa, capacitação da equipe e criação de base de conhecimento | Contratar especialistas internos | Em Análise |
+| RISK06 | Processo de desenvolvimento demorado | Definir prazos realistas, realizar entregas incrementais e utilizar metodologias ágeis | Refazer todo o planejamento | Monitorado |
+| RISK07 | Indisponibilidade de componentes | Identificar fornecedores alternativos e manter um estoque mínimo de segurança | Ajustar cronograma/esperar reposição | Sob Observação |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software | Incentivar a importância da acessibilidade, seguir boas práticas e criar versão acessível | Mudar de empresa | Em Avaliação |
+| RISK09 | Funcionário não ter facilidade com tecnologia | Oferecer treinamentos, guias simplificados, interface intuitiva e suporte técnico | Substituir o funcionário | Monitorado |
