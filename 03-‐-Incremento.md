@@ -183,33 +183,41 @@
 #### Serviço: Gestor
 
 ##### Operações
-- +Buscar dados de cadastro do gestor  
-- +Validar dados de cadastro do gestor  
-- +Coletar dados de login do gestor  
-- +Validar dados de login do gestor  
-- +Inserir gestor  
+| << Serviço: Gestor >> |
+|--|
+| + Buscar dados de cadastro do gestor |
+| + Validar dados de cadastro do gestor |
+| + Coletar dados de login do gestor |
+| + Validar dados de login do gestor |
+| + Inserir gestor |
 
 ---
 
 #### Serviço: Funcionário
 
 ##### Operações
-- +Buscar dados de cadastro do funcionário  
-- +Validar dados de cadastro do funcionário  
-- +Coletar dados de login do funcionario  
-- +Validar dados de login do funcionario  
-- +Buscar funcionário  
-- +Inserir funcionário  
+
+| << Serviço: Funcionário >> |
+|--|
+| + Buscar dados de cadastro do funcionário |
+| + Validar dados de cadastro do funcionário |
+| + Coletar dados de login do funcionário |
+| + Validar dados de login do funcionário |
+| + Buscar funcionário |
+| + Inserir funcionário |
 
 ---
 
 #### Serviço: FISPQ (Ficha de Informação de Segurança de Produto Químico)
 
 ##### Operações
-- +Buscar lista de produtos químicos  
-- +Buscar categorias da FISPQ  
-- +Buscar subcategorias da FISPQ  
-- +Coletar nome do produto para busca  
+
+| << Serviço: FISPQ (Ficha de Informação de Segurança de Produto Químico) >> |
+|--|
+| + Buscar lista de produtos químicos |
+| + Buscar categorias da FISPQ |
+| + Buscar subcategorias da FISPQ |
+| + Coletar nome do produto para busca |
 
 ---
 
@@ -218,20 +226,27 @@
 > Serviço exclusivo que realiza o fluxo completo: upload do arquivo, transcrição, categorização e inserção no banco de dados.
 
 ##### Operações
-- +Coletar arquivo da FISPQ para cadastro  
-- +Coletar confirmação do arquivo da FISPQ  
-- +Transcrever FISPQ  
-- +Categorizar informações da FISPQ  
-- +Inserir FISPQ no banco de dados  
+
+| << Serviço: Cadastro de Ficha (FISPQ) >> |
+|--|
+| + Coletar arquivo da FISPQ para cadastro |
+| + Coletar confirmação do arquivo da FISPQ |
+| + Transcrever FISPQ |
+| + Categorizar informações da FISPQ |
+| + Inserir FISPQ no banco de dados |
 
 ---
 
 #### Serviço: Mensageria
 
 ##### Operações
-- +Exibir mensagem de sucesso do cadastro  
-- +Exibir mensagem de erro do cadastro  
-- +Exibir mensagem de sucesso do login  
-- +Exibir mensagem de erro do login  
-- +Exibir mensagem de erro no cadastro de nova FISPQ  
-- +Exibir mensagem de sucesso no cadastro de nova FISPQ  
+
+| << Serviço: Mensageria >> |
+|--|
+| + Exibir mensagem de sucesso do cadastro |
+| + Exibir mensagem de erro do cadastro |
+| + Exibir mensagem de sucesso do login  |
+| + Exibir mensagem de erro do login |
+| + Exibir mensagem de erro no cadastro de nova FISPQ |
+| + Exibir mensagem de sucesso no cadastro de nova FISPQ |
+
