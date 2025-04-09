@@ -143,3 +143,9 @@
 - <u>Fornecedores de produtos químicos</u>
 - <u>Transportadoras de produtos químicos</u>
 
+# Fase de Análise
+
+| Operações | Processo To Be | Casos de Uso |
+|--|--|--|
+|  |  |  |
+
