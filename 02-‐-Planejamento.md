@@ -20,8 +20,10 @@
 | HU05 | Que o funcionário esteja logado | O funcionário insere o nome da substância na barra de pesquisa | O sistema exibirá as substâncias encontradas com este nome, se houver  |
 | HU06 | Que o funcionário esteja logado | O funcionário abrir a home page | O sistema exibirá as substâncias ordenadas por ordem alfabética  |
 
-# Estimativa baseada em ponto por UC
-## UC01: Cadastrar-se
+# Estimativas
+
+## Estimativa baseada em ponto por UC
+### UC01: Cadastrar-se
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
 | Média | Comunicação com Banco de Dados via rede | 2 |
@@ -43,7 +45,7 @@
 | Média | Criar Funcionário/Gestor | 2 |
 |  |  | Total = 2 |
 
-## UC02: Identificar-se
+### UC02: Identificar-se
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
 | Média | Comunicação com Banco de Dados via rede | 2 |
@@ -65,7 +67,7 @@
 | Simples | Identificar Funcionário/Gestor | 1 |
 |  |  | Total = 1 |
 
-## UC03: Visualizar lista de produtos químicos
+### UC03: Visualizar lista de produtos químicos
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
 | Média | Comunicação com Banco de Dados via rede | 2 |
@@ -87,7 +89,7 @@
 | Simples | Ler FISPQ's do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-## UC04: Buscar por nome de produto químico
+### UC04: Buscar por nome de produto químico
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
 | Média | Comunicação com Banco de Dados via rede | 2 |
@@ -109,7 +111,7 @@
 | Simples | Recuperar FISPQ do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-## UC05: Selecionar categoria de informação desejada
+### UC05: Selecionar categoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
 | Média | Comunicação com Banco de Dados via rede | 2 |
@@ -131,7 +133,7 @@
 | Simples | Recuperar categoria de informação do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-## UC06: Selecionar subcategoria de informação desejada
+### UC06: Selecionar subcategoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
 | Média | Comunicação com Banco de Dados via rede | 2 |
@@ -153,7 +155,7 @@
 | Simples | Recuperar subcategoria de informação do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-## UC07: Cadastrar nova FISPQ
+### UC07: Cadastrar nova FISPQ
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
 | Média | Comunicação com Banco de Dados via rede | 2 |
@@ -175,7 +177,7 @@
 | Complexa | Inserir e/ou atualizar nova FISPQ | 3 |
 |  |  | Total = 3 |
 
-## Estimativas baseadas em PUC
+### Estimativas baseadas em PUC
 | Casos de uso | Tipo de interação | Regas de negócio | Entidades | Tipos de manipulação | Total de PNAs | Coeficiente | PA | DA | PUC |
 |--|--|--|--|--|--|--|--|--|--|
 | UC01: Cadastrar-se | Média e Complexa | Simples | Média | Média | 10 | 1 | 10 | 18 | 5 |
@@ -187,7 +189,7 @@
 | UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Média | Complexa | 12 | 1 | 12 | 18 | 6 |
 | Total PUC |  |  |  |  | |  |  |  | 33,5 |
 
-# Estimativa de Prazo
+## Estimativa de Prazo
 ### A produtividade média da empresa é de 20 horas/PUC
 ### Total de PUC: 33,5
 ### 20% a mais de horas pelos riscos
@@ -199,6 +201,84 @@
 ### Reunião de Planejamento: 2 dia = 64h 
 ### Total de dias utilizados: ((800/ 4) / 8) + 1 + 2 = 28 dias, ou seja, 896h
 
-# Estimativa de Custo
+## Estimativa de Custo
 ### Valor Hora de trabalho: R$70,00 
 ### Custo total: 896 x 70 = R$62.720,00
+
+# Riscos
+
+## Lista de Riscos
+
+| Identificador | Descrição | Fonte |
+|--|--|--|
+| RISK01 | Desmotivação/Desfalque da equipe | Pessoa - Equipe |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Pessoa - Equipe |
+| RISK03 | Não se adequar a como o mercado está funcionando | Pessoa - Mercado |
+| RISK04 | Custos elevados | Projeto - Orçamento |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Projeto - Processo |
+| RISK06 | Processo de desenvolvimento demorado | Projeto - Cronograma |
+| RISK07 | Indisponibilidade de componentes | Tecnologia - Software |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software | Tecnologia - Hardware e Software |
+| RISK09 | Funcionário não ter facilidade com tecnologia | Tecnologia - Experiência com a tecnologia |
+
+## Lista de riscos priorizados
+
+| Identificador | Riscos | Probabilidade | Impacto | Importância | 
+|--|--|--|--|--|
+| RISK01 | Desmotivação/Desfalque da equipe | Baixa | Alto | Média |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Baixa | Médio | Média |
+| RISK03 | Não se adequar a como o mercado está funcionando | Baixa | Médio | Baixa |
+| RISK04 | Custos elevados | Alta | Alto | Alta |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Baixa | Alto | Média |
+| RISK06 | Processo de desenvolvimento demorado | Média | Médio | Média |
+| RISK07 | Indisponibilidade de componentes | Média | Alto | Média |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software | Baixa | Médio | Baixa |
+| RISK09 | Funcionário não ter facilidade com tecnologia | Baixa | Médio | Baixa |
+
+## Plano de Mitigação de Riscos
+
+| Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (Impacto) |
+|--|--|--|--|
+| RISK01 | Desmotivação/Desfalque da equipe | Bons benefícios, reconhecimento e incentivo | Automatizar processos para reduzir dependência de equipe |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Comprovar eficiência com demonstrações e cases de sucesso | Oferecer suporte e treinamento contínuo para adaptação |
+| RISK03 | Não se adequar a como o mercado está funcionando | Monitoramento de tendências e feedback de clientes | Adaptação ágil do produto às necessidades do mercado |
+| RISK04 | Custos elevados | Busca por alternativas mais econômicas e parcerias estratégicas | Redução de custos com otimização de processos |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Consultoria externa e capacitação da equipe | Criar uma base de conhecimento acessível sobre o tema |
+| RISK06 | Processo de desenvolvimento demorado | Definir prazos realistas e realizar entregas incrementais | Uso de metodologias ágeis para otimizar o fluxo de trabalho |
+| RISK07 | Indisponibilidade de componentes | Identificação prévia de fornecedores alternativos | Manutenção de um estoque mínimo de segurança |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software | Incentivar a importância da acessibilidade e seguir boas práticas | Criar uma versão acessível com opções de personalização |
+| RISK09 | Funcionário não ter facilidade com tecnologia | Treinamentos e guias de uso simplificados | Interface intuitiva e suporte técnico disponível |
+
+## Plano de Contingência de Riscos
+
+| Identificador | Descrição do Risco | Ação de Contingência |
+|--|--|--|
+| RISK01 | Desmotivação/Desfalque da equipe | Substituir a equipe |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Mudar de empresa |
+| RISK03 | Não se adequar a como o mercado está funcionando | Mudar todo o sistema |
+| RISK04 | Custos elevados | - |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Contratar nossos próprios especialistas |
+| RISK06 | Processo de desenvolvimento demorado | Refazer todo o planjemaneto |
+| RISK07 | Indisponibilidade de componentes | Esperar |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software | Mudar de empresa |
+| RISK09 | Funcionário não ter facilidade com tecnologia | Substituir funcionário |
+
+## Monitoramento de Riscos
+
+| Identificador | Descrição do Risco | Mitigação | Contingência | Status |
+|--|--|--|--|--|
+| RISK01 | Desmotivação/Desfalque da equipe | Oferecer bons benefícios, reconhecimento e incentivo | Substituir a equipe | Monitorado |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Comprovar eficiência com demonstrações, cases de sucesso e suporte contínuo | Mudar de empresa | Em Progresso |
+| RISK03 | Não se adequar a como o mercado está funcionando | Monitoramento de tendências, coleta de feedback e adaptação ágil do produto | Mudar todo o sistema | Em Avaliação |
+| RISK04 | Custos elevados | Buscar alternativas econômicas, parcerias estratégicas e otimização de processos | Sem ação definida | Crítico |
+| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Consultoria externa, capacitação da equipe e criação de base de conhecimento | Contratar especialistas internos | Em Análise |
+| RISK06 | Processo de desenvolvimento demorado | Definir prazos realistas, realizar entregas incrementais e utilizar metodologias ágeis | Refazer todo o planejamento | Monitorado |
+| RISK07 | Indisponibilidade de componentes | Identificar fornecedores alternativos e manter um estoque mínimo de segurança | Ajustar cronograma/esperar reposição | Sob Observação |
+| RISK08 | Empresa não disponibilizar acessibilidade para o software | Incentivar a importância da acessibilidade, seguir boas práticas e criar versão acessível | Mudar de empresa | Em Avaliação |
+| RISK09 | Funcionário não ter facilidade com tecnologia | Oferecer treinamentos, guias simplificados, interface intuitiva e suporte técnico | Substituir o funcionário | Monitorado |
+
+# Cronograma
+![cronograma](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/cronograma.png?raw=true)
+
+# Quadro Kanban
+![kanban](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/kanban.png?raw=true)
