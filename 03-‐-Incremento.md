@@ -145,6 +145,8 @@
 
 # Fase de Análise
 
+## Operações candidatas
+
 | Operações | Processo To Be | Casos de Uso |
 |--|--|--|
 |  |  |  |
