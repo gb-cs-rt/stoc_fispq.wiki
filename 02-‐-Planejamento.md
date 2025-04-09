@@ -192,12 +192,12 @@
 ### Total de PUC: 33,5
 ### 20% a mais de horas pelos riscos
 ### Total de horas utilizadas: (33,5 x 20) x 1,2 = 804h
-### Total de dias de desenvolvimento: (804 / 4) / 8 = 25,125 dias (arrendado para 25 dias / 800h)
+### Total de dias de desenvolvimento: (804 / 4) / 8 = 25,125 dias (arrendado para 25 dias, ou seja, 800h)
 ### Equipe de 4 pessoas
 ### Jornada de 8 horas diárias
 ### Reunião de Kickoff: 1 dia = 32h
 ### Reunião de Planejamento: 2 dia = 64h 
-### Total de dias utilizados: ((800/ 4) / 8) + 1 + 2 = 28 dias / 896h
+### Total de dias utilizados: ((800/ 4) / 8) + 1 + 2 = 28 dias, ou seja, 896h
 
 # Estimativa de Custo
 ### Valor Hora de trabalho: R$70,00 
