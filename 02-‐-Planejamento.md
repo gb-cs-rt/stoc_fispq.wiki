@@ -254,59 +254,48 @@
 
 ## Lista de riscos priorizados
 
-| Identificador | Riscos | Probabilidade | Impacto | Importância | 
-|--|--|--|--|--|
-| RISK01 | Desmotivação/Desfalque da equipe | Baixa | Alto | Média |
-| RISK02 | Empresa optar pelo método tradicional que já usam | Baixa | Médio | Média |
-| RISK03 | Não se adequar a como o mercado está funcionando | Baixa | Médio | Baixa |
-| RISK04 | Custos elevados | Alta | Alto | Alta |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Baixa | Alto | Média |
-| RISK06 | Processo de desenvolvimento demorado | Média | Médio | Média |
-| RISK07 | Indisponibilidade de componentes | Média | Alto | Média |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software | Baixa | Médio | Baixa |
-| RISK09 | Funcionário não ter facilidade com tecnologia | Baixa | Médio | Baixa |
+| Identificador | Riscos | Probabilidade | Impacto | Importância |
+|---------------|--------|---------------|---------|-------------|
+| RISK05        | Alteração no modelo/formato de armazenamento das FISPQs | Média | Alto | **Alta** |
+| RISK09        | Falta de infraestrutura para disponibilizar o software | Média | Alto | **Alta** |
+| RISK03        | Não aceitação do sistema por parte dos funcionários | Baixa | Alto | **Média** |
+| RISK06        | Custos elevados dos serviços Cloud | Média | Médio | **Média** |
+| RISK01        | Desmotivação/Desfalque da equipe | Baixa | Alto | **Média** |
+| RISK07        | Ausência de especialistas de Produtos Químicos na empresa | Baixa | Alto | **Média** |
+| RISK10        | Funcionário ou Gestor não se adaptar ao sistema | Baixa | Médio | **Baixa** |
+| RISK08        | Tarefas complexas demais para desenvolvimento durante os laboratórios | Baixa | Médio | **Baixa** |
+| RISK04        | Alteração da Norma das FISPQs pelo órgão regulamentador | Baixa | Médio | **Baixa** |
+| RISK02        | Empresa optar pelo método tradicional que já usam | Baixa | Médio | **Baixa** |
 
 ## Plano de Mitigação de Riscos
 
-| Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (Impacto) |
-|--|--|--|--|
-| RISK01 | Desmotivação/Desfalque da equipe | Bons benefícios, reconhecimento e incentivo | Automatizar processos para reduzir dependência de equipe |
-| RISK02 | Empresa optar pelo método tradicional que já usam | Comprovar eficiência com demonstrações e cases de sucesso | Oferecer suporte e treinamento contínuo para adaptação |
-| RISK03 | Não se adequar a como o mercado está funcionando | Monitoramento de tendências e feedback de clientes | Adaptação ágil do produto às necessidades do mercado |
-| RISK04 | Custos elevados | Busca por alternativas mais econômicas e parcerias estratégicas | Redução de custos com otimização de processos |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Consultoria externa e capacitação da equipe | Criar uma base de conhecimento acessível sobre o tema |
-| RISK06 | Processo de desenvolvimento demorado | Definir prazos realistas e realizar entregas incrementais | Uso de metodologias ágeis para otimizar o fluxo de trabalho |
-| RISK07 | Indisponibilidade de componentes | Identificação prévia de fornecedores alternativos | Manutenção de um estoque mínimo de segurança |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software | Incentivar a importância da acessibilidade e seguir boas práticas | Criar uma versão acessível com opções de personalização |
-| RISK09 | Funcionário não ter facilidade com tecnologia | Treinamentos e guias de uso simplificados | Interface intuitiva e suporte técnico disponível |
+| Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (impacto) |
+|---------------|--------------------|-----------------------------------|------------------------------|
+| RISK05 | Alteração no modelo/formato de armazenamento das FISPQs | Monitoramento constante das práticas do setor e possíveis mudanças regulatórias | Projeto modular e flexível para facilitar adaptação a novos formatos |
+| RISK09 | Falta de infraestrutura para disponibilizar o software | Verificação antecipada dos requisitos técnicos junto ao cliente | Utilizar infraestrutura em nuvem escalável e de baixo custo inicial |
+| RISK03 | Não aceitação do sistema por parte dos funcionários | Engajamento desde o início com treinamentos e coleta de feedback | Interface amigável e suporte contínuo no uso da solução |
+| RISK06 | Custos elevados dos serviços Cloud | Planejamento de recursos e uso de ferramentas de monitoramento de custos | Otimização da infraestrutura e uso de serviços sob demanda |
+| RISK01 | Desmotivação/Desfalque da equipe | Bons benefícios, reconhecimento e incentivo | Sempre realizar a documentação adequada do desenvolvimento e tracking do desempenho |
+| RISK07 | Ausência de especialistas de Produtos Químicos na empresa | Consultoria externa e capacitação da equipe | Criar uma base de conhecimento acessível sobre o tema |
+| RISK10 | Funcionário ou Gestor não se adaptar ao sistema | Treinamentos e manuais de uso prático | Interface simples, com suporte técnico e canais de ajuda rápida |
+| RISK08 | Tarefas complexas demais para desenvolvimento durante os laboratórios | Divisão antecipada das tarefas por complexidade e definição de prioridades | Adaptação dos requisitos para o escopo viável dentro do cronograma |
+| RISK04 | Alteração da Norma das FISPQs pelo órgão regulamentador | Acompanhamento de atualizações legais e relacionamento com órgãos reguladores | Arquitetura de sistema preparada para mudanças frequentes |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Apresentação de cases de sucesso e testes comparativos | Suporte e onboarding facilitado para transição gradual |
 
 ## Plano de Contingência de Riscos
 
 | Identificador | Descrição do Risco | Ação de Contingência |
-|--|--|--|
-| RISK01 | Desmotivação/Desfalque da equipe | Substituir a equipe |
-| RISK02 | Empresa optar pelo método tradicional que já usam | Mudar de empresa |
-| RISK03 | Não se adequar a como o mercado está funcionando | Mudar todo o sistema |
-| RISK04 | Custos elevados | - |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Contratar nossos próprios especialistas |
-| RISK06 | Processo de desenvolvimento demorado | Refazer todo o planjemaneto |
-| RISK07 | Indisponibilidade de componentes | Esperar |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software | Mudar de empresa |
-| RISK09 | Funcionário não ter facilidade com tecnologia | Substituir funcionário |
-
-## Monitoramento de Riscos
-
-| Identificador | Descrição do Risco | Mitigação | Contingência | Status |
-|--|--|--|--|--|
-| RISK01 | Desmotivação/Desfalque da equipe | Oferecer bons benefícios, reconhecimento e incentivo | Substituir a equipe | Monitorado |
-| RISK02 | Empresa optar pelo método tradicional que já usam | Comprovar eficiência com demonstrações, cases de sucesso e suporte contínuo | Mudar de empresa | Em Progresso |
-| RISK03 | Não se adequar a como o mercado está funcionando | Monitoramento de tendências, coleta de feedback e adaptação ágil do produto | Mudar todo o sistema | Em Avaliação |
-| RISK04 | Custos elevados | Buscar alternativas econômicas, parcerias estratégicas e otimização de processos | Sem ação definida | Crítico |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Consultoria externa, capacitação da equipe e criação de base de conhecimento | Contratar especialistas internos | Em Análise |
-| RISK06 | Processo de desenvolvimento demorado | Definir prazos realistas, realizar entregas incrementais e utilizar metodologias ágeis | Refazer todo o planejamento | Monitorado |
-| RISK07 | Indisponibilidade de componentes | Identificar fornecedores alternativos e manter um estoque mínimo de segurança | Ajustar cronograma/esperar reposição | Sob Observação |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software | Incentivar a importância da acessibilidade, seguir boas práticas e criar versão acessível | Mudar de empresa | Em Avaliação |
-| RISK09 | Funcionário não ter facilidade com tecnologia | Oferecer treinamentos, guias simplificados, interface intuitiva e suporte técnico | Substituir o funcionário | Monitorado |
+|---------------|--------------------|-----------------------|
+| RISK05 | Alteração no modelo/formato de armazenamento das FISPQs | Desenvolver um adaptador de compatibilidade para os novos formatos e manter equipe técnica pronta para mudanças emergenciais |
+| RISK09 | Falta de infraestrutura para disponibilizar o software | Migrar rapidamente para uma infraestrutura terceirizada (ex: cloud pública) ou replanejar a entrega com foco em disponibilidade mínima viável |
+| RISK03 | Não aceitação do sistema por parte dos funcionários | Coletar feedback e promover mudanças na interface |
+| RISK06 | Custos elevados dos serviços Cloud | Migrar para outro provedor mais econômico ou limitar recursos não essenciais temporariamente |
+| RISK01 | Desmotivação/Desfalque da equipe | Substituir membros da equipe e redistribuir tarefas emergenciais até estabilização; reavaliar prazos |
+| RISK07 | Ausência de especialistas de Produtos Químicos na empresa | Buscar parceiros técnicos ou consultorias externas especializadas para apoiar nos pontos críticos |
+| RISK10 | Funcionário ou Gestor não se adaptar ao sistema | Acompanhar individualmente os casos críticos e considerar a substituição da função ou reforço técnico assistido |
+| RISK08 | Tarefas complexas demais para desenvolvimento durante os laboratórios | Repriorizar funcionalidades e postergar itens mais complexos para ciclos futuros; realocar esforços em entregas viáveis |
+| RISK04 | Alteração da Norma das FISPQs pelo órgão regulamentador | Adaptação do sistema de categorização para corresponder com a nova norma |
+| RISK02 | Empresa optar pelo método tradicional que já usam | Encerrar a proposta e redirecionar os esforços para novos clientes com maior aderência à inovação |
 
 # Cronograma
 ![cronograma](https://github.com/gb-cs-rt/stoc_fispq/blob/main/Imagens/cronograma.png?raw=true)
