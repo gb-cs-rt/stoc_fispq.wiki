@@ -45,6 +45,10 @@
 | Média | Criar Funcionário/Gestor | 2 |
 |  |  | Total = 2 |
 
+### Total = 10 pontos
+
+---
+
 ### UC02: Identificar-se
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
@@ -66,6 +70,10 @@
 |--|--|--|
 | Simples | Identificar Funcionário/Gestor | 1 |
 |  |  | Total = 1 |
+
+### Total = 9 pontos
+
+---
 
 ### UC03: Visualizar lista de produtos químicos
 | Tipo de interação | Descrição | Valor | 
@@ -89,6 +97,10 @@
 | Simples | Ler FISPQ's do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
+### Total = 9 pontos
+
+---
+
 ### UC04: Buscar por nome de produto químico
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
@@ -110,6 +122,10 @@
 |--|--|--|
 | Simples | Recuperar FISPQ do Banco de Dados | 1 |
 |  |  | Total = 1 |
+
+### Total = 9 pontos
+
+---
 
 ### UC05: Selecionar categoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
@@ -133,6 +149,10 @@
 | Simples | Recuperar categoria de informação do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
+### Total = 9 pontos
+
+---
+
 ### UC06: Selecionar subcategoria de informação desejada
 | Tipo de interação | Descrição | Valor | 
 |--|--|--|
@@ -154,6 +174,10 @@
 |--|--|--|
 | Simples | Recuperar subcategoria de informação do Banco de Dados | 1 |
 |  |  | Total = 1 |
+
+### Total = 9 pontos
+
+---
 
 ### UC07: Cadastrar nova FISPQ
 | Tipo de interação | Descrição | Valor | 
@@ -177,6 +201,10 @@
 | Complexa | Inserir e/ou atualizar nova FISPQ | 3 |
 |  |  | Total = 3 |
 
+### Total = 12 pontos
+
+---
+
 ### Estimativas baseadas em PUC
 | Casos de uso | Tipo de interação | Regas de negócio | Entidades | Tipos de manipulação | Total de PNAs | Coeficiente | PA | DA | PUC |
 |--|--|--|--|--|--|--|--|--|--|
@@ -191,15 +219,17 @@
 
 ## Estimativa de Prazo
 ### A produtividade média da empresa é de 20 horas/PUC
-### Total de PUC: 33,5
-### 20% a mais de horas pelos riscos
+### Total de PUCs: 33,5
+#### (20% a mais de horas pelos riscos)
 ### Total de horas utilizadas: (33,5 x 20) x 1,2 = 804h
 ### Total de dias de desenvolvimento: (804 / 4) / 8 = 25,125 dias (arrendado para 25 dias, ou seja, 800h)
-### Equipe de 4 pessoas
-### Jornada de 8 horas diárias
-### Reunião de Kickoff: 1 dia = 32h
-### Reunião de Planejamento: 2 dia = 64h 
-### Total de dias utilizados: ((800/ 4) / 8) + 1 + 2 = 28 dias, ou seja, 896h
+#### - Equipe de 4 pessoas
+#### - Jornada de 8 horas diárias
+---
+### Reunião de Kickoff: 1 dia = 8h x 4p = 32h
+### Reunião de Planejamento: 2 dia = 16h x 4p = 64h 
+---
+### Total de dias utilizados: (25 + 1 + 2) = 28 dias, ou seja, 896h
 
 ## Estimativa de Custo
 ### Valor Hora de trabalho: R$70,00 
