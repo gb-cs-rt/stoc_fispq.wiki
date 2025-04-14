@@ -243,13 +243,14 @@
 |--|--|--|
 | RISK01 | Desmotivação/Desfalque da equipe | Pessoa - Equipe |
 | RISK02 | Empresa optar pelo método tradicional que já usam | Pessoa - Equipe |
-| RISK03 | Não se adequar a como o mercado está funcionando | Pessoa - Mercado |
-| RISK04 | Custos elevados | Projeto - Orçamento |
-| RISK05 | Ausência de especialistas de Produtos Químicos na empresa | Projeto - Processo |
-| RISK06 | Processo de desenvolvimento demorado | Projeto - Cronograma |
-| RISK07 | Indisponibilidade de componentes | Tecnologia - Software |
-| RISK08 | Empresa não disponibilizar acessibilidade para o software | Tecnologia - Hardware e Software |
-| RISK09 | Funcionário não ter facilidade com tecnologia | Tecnologia - Experiência com a tecnologia |
+| RISK03 | Não aceitação do sistema por parte dos funcionários | Pessoa - Cliente |
+| RISK04 | Alteração da Norma das FISPQs pelo órgão regulamentador | Pessoa - Mercado |
+| RISK05 | Alteração no modelo / formato de armazenamento das FISPQs | Pessoa - Mercado |
+| RISK05 | Custos elevados dos serviços Cloud | Projeto - Orçamento |
+| RISK06 | Ausência de especialistas de Produtos Químicos na empresa | Projeto - Processo |
+| RISK07 | Tarefas complexas demais para desenvolvimento durante os laboratórios | Projeto - Cronograma |
+| RISK08 | Falta de infraestrutura para disponibilizar o software | Tecnologia - Hardware |
+| RISK10 | Funcionário ou Gestor não se adaptar ao sistema | Tecnologia - Experiência com a tecnologia |
 
 ## Lista de riscos priorizados
 
