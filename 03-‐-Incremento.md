@@ -23,7 +23,7 @@
 | Cadastrar nova FISPQ | FISPQ | - O gestor acessa a página inicial do sistema e seleciona a opção “Cadastrar nova FISPQ”.<br>- O gestor submete o arquivo da FISPQ ao sistema (PDF, imagem, etc.)<br>- O gestor pré-visualiza o arquivo submetido para confirmar a submissão da ficha correta.<br>- O gestor envia o formulário de cadastro de nova ficha. | Não há |
 
 ## Diagrama de Casos de Uso
-![image](https://github.com/gb-cs-rt/stoc_fispq/blob/main/diagrama_casos_de_uso.png)
+![image](https://github.com/gb-cs-rt/stoc_fispq/blob/main/imagens/diagrama_casos_de_uso.png)
 
 ## Especificação dos Casos de Uso
 
