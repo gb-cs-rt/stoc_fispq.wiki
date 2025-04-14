@@ -180,7 +180,7 @@
 
 ### Serviços do Sistema
 
-#### Serviço: Gestor - Operações
+#### Gestor - Operações
 | << Serviço: Gestor >> |
 |--|
 | + Buscar dados de cadastro do gestor |
@@ -191,7 +191,7 @@
 
 ---
 
-#### Serviço: Funcionário - Operações
+#### Funcionário - Operações
 | << Serviço: Funcionário >> |
 |--|
 | + Buscar dados de cadastro do funcionário |
@@ -203,7 +203,7 @@
 
 ---
 
-#### Serviço: FISPQ (Ficha de Informação de Segurança de Produto Químico) - Operações
+#### FISPQ (Ficha de Informação de Segurança de Produto Químico) - Operações
 | << Serviço: FISPQ (Ficha de Informação de Segurança de Produto Químico) >> |
 |--|
 | + Buscar lista de produtos químicos |
@@ -213,7 +213,7 @@
 
 ---
 
-#### Serviço: Cadastro de Ficha (FISPQ) - Operações
+#### Cadastro de Ficha (FISPQ) - Operações
 
 | << Serviço: Cadastro de Ficha (FISPQ) >> |
 |--|
@@ -227,7 +227,7 @@
 
 ---
 
-#### Serviço: Mensageria - Operações
+#### Mensageria - Operações
 
 | << Serviço: Mensageria >> |
 |--|
