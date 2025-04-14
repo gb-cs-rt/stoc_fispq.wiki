@@ -206,6 +206,13 @@
 ---
 
 ### Estimativas baseadas em PUC
+
+#### PNAs (Pontos Não Ajustados)
+#### Coeficiente = 1
+#### PA (Pontos Ajustados) = PNA x C
+#### DA (Dimensões do Ambiente) = 18
+#### PUC = (PA x DA) / 36
+
 | Casos de uso | Tipo de interação | Regas de negócio | Entidades | Tipos de manipulação | Total de PNAs | Coeficiente | PA | DA | PUC |
 |--|--|--|--|--|--|--|--|--|--|
 | UC01: Cadastrar-se | Média e Complexa | Simples | Média | Média | 10 | 1 | 10 | 18 | 5 |
