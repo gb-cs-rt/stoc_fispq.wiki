@@ -244,3 +244,4 @@
 
 ## Análise de Gap
 
+
