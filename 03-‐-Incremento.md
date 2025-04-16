@@ -244,4 +244,10 @@
 
 ## Análise de Gap
 
+Considerando o contexto do nosso projeto, não há atualmente nenhum repositório ou registro de serviços existente na organização. Isso significa que esta é a primeira iniciativa de desenvolvimento e implementação de serviços dentro do ambiente organizacional.
 
+Dessa forma, a etapa de Análise de Gap — cujo objetivo é identificar lacunas entre os serviços candidatos e os serviços já existentes — não se aplica ao nosso cenário. Não há base de serviços pré-existente que possa ser analisada ou reutilizada, o que inviabiliza a identificação de sobreposições, reusos ou necessidades de mediação.
+
+## Análise de Realização
+
+Com base na justificativa apresentada acima, todos os serviços candidatos se enquadram no cenário de reuso "Operação não existente". Sendo assim, a estratégia de realização adotada para este projeto é a **implementação completa, do zero**, de todos os componentes de serviço identificados. Essa abordagem garante que todos os serviços necessários sejam construídos de forma alinhada aos requisitos do sistema e aos princípios da arquitetura orientada a serviços.
