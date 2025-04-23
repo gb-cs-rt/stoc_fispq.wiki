@@ -184,9 +184,7 @@
 | << Serviço: Gestor >> |
 |--|
 | + Buscar dados de cadastro do gestor |
-| + Validar dados de cadastro do gestor |
 | + Coletar dados de login do gestor |
-| + Validar dados de login do gestor |
 | + Inserir gestor |
 
 ---
@@ -195,9 +193,7 @@
 | << Serviço: Funcionário >> |
 |--|
 | + Buscar dados de cadastro do funcionário |
-| + Validar dados de cadastro do funcionário |
 | + Coletar dados de login do funcionário |
-| + Validar dados de login do funcionário |
 | + Buscar funcionário |
 | + Inserir funcionário |
 
@@ -213,9 +209,9 @@
 
 ---
 
-#### Cadastro de Ficha (FISPQ) - Operações
+#### Cadastrar Ficha (FISPQ) - Operações
 
-| << Serviço: Cadastro de Ficha (FISPQ) >> |
+| << Serviço: Cadastrar Ficha (FISPQ) >> |
 |--|
 | + Coletar arquivo da FISPQ para cadastro |
 | + Coletar confirmação do arquivo da FISPQ |
@@ -227,9 +223,20 @@
 
 ---
 
-#### Mensageria - Operações
+#### Validar Informações - Operações
 
-| << Serviço: Mensageria >> |
+| << Serviço: Validar Informações >> |
+|--|
+| + Validar dados de cadastro do gestor |
+| + Validar dados de login do gestor |
+| + Validar dados de cadastro do funcionário |
+| + Validar dados de login do funcionário |
+
+---
+
+#### Enviar Mensagem - Operações
+
+| << Serviço: Enviar Mensagem >> |
 |--|
 | + Exibir mensagem de sucesso do cadastro |
 | + Exibir mensagem de erro do cadastro |
