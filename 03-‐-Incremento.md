@@ -206,6 +206,7 @@
 | + Buscar categorias da FISPQ |
 | + Buscar subcategorias da FISPQ |
 | + Coletar nome do produto para busca |
+| + Inserir FISPQ no banco de dados |
 
 ---
 
@@ -217,7 +218,6 @@
 | + Coletar confirmação do arquivo da FISPQ |
 | + Transcrever FISPQ |
 | + Categorizar informações da FISPQ |
-| + Inserir FISPQ no banco de dados |
 
 > Serviço exclusivo que realiza o fluxo completo: upload do arquivo, transcrição, categorização e inserção no banco de dados.
 
