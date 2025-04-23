@@ -258,3 +258,5 @@ Dessa forma, a etapa de Análise de Gap — cujo objetivo é identificar lacunas
 ## Análise de Realização
 
 Com base na justificativa apresentada acima, todos os serviços candidatos se enquadram no cenário de reuso "Operação não existente". Sendo assim, a estratégia de realização adotada para este projeto é a **implementação completa, do zero**, de todos os componentes de serviço identificados. Essa abordagem garante que todos os serviços necessários sejam construídos de forma alinhada aos requisitos do sistema e aos princípios da arquitetura orientada a serviços.
+
+# Fase de Design
