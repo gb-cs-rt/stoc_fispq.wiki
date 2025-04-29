@@ -205,7 +205,7 @@
 | + Buscar lista de produtos químicos |
 | + Buscar categorias da FISPQ |
 | + Buscar subcategorias da FISPQ |
-| + Coletar nome do produto para busca |
+| + Buscar FISPQ pelo nome do produto |
 | + Inserir FISPQ no banco de dados |
 
 ---
