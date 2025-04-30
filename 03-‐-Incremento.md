@@ -366,6 +366,67 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 ---
 
+# Fase de Design
+
+## Especificação de Contrato de Serviços
+
+---
+
+### Serviço FISPQ (Ficha de Informação de Segurança de Produto Químico)
+
+#### FISPQ - Descrição
+| Descrição | |
+|--|--|
+| **Domínio** | Produtos Químicos |
+| **Taxonomia** | Serviço Entidade |
+| **Operações** | + Buscar lista de produtos químicos<br>+ Buscar categorias da FISPQ<br>+ Buscar subcategorias da FISPQ<br>+ Buscar FISPQ pelo nome do produto<br>+ Inserir FISPQ no banco de dados |
+
+---
+
+#### FISPQ - Esquema de Mensagens
+
+| << Mensagem >><br>ProdutoQuimico |
+|--|
+| - Nome do Produto: texto |
+| - Código do Produto: texto |
+| - Data de Cadastro: data |
+
+| << Mensagem >><br>DetalhesFISPQ |
+|--|
+| - Nome do Produto: texto |
+| - Categorias: lista |
+| - Subcategorias: lista |
+| - Informações: lista de pares (seção, conteúdo) |
+
+#### FISPQ - Interface de Serviço
+
+| << Interface Serviço >><br>FISPQ |
+|--|
+| + Buscar lista de produtos químicos<br>**entrada:** nenhuma<br>**saída:** lista de ProdutoQuimico |
+| + Buscar categorias da FISPQ<br>**entrada:** nenhuma<br>**saída:** lista de texto |
+| + Buscar subcategorias da FISPQ<br>**entrada:** nenhuma<br>**saída:** lista de texto |
+| + Buscar FISPQ pelo nome do produto<br>**entrada:** texto (nome do produto)<br>**saída:** DetalhesFISPQ |
+| + Inserir FISPQ no banco de dados<br>**entrada:** DetalhesFISPQ<br>**saída:** verdadeiro/falso |
+
+#### FISPQ - Políticas de Serviço
+| Política | Como |
+|--|--|
+| **Autenticação** | Necessária apenas para gestores ao cadastrar novas FISPQs |
+| **Autorização** | Consulta liberada apenas para usuários autenticados |
+| **Criptografia** | Todos os dados são transmitidos com segurança (HTTPS) |
+| **Limites de Uso** | 50 requisições por minuto por usuário autenticado |
+
+#### FISPQ - Service Level Agreements
+| SLA | Como |
+|--|--|
+| **Disponibilidade** | 99,9% do tempo mensal |
+| **Tempo de resposta** | Até 1000 ms em 95% das requisições |
+| **Taxa de sucesso** | 99,8% para operações válidas |
+| **Capacidade de processamento** | Suporte a 30 requisições simultâneas |
+| **Suporte Técnico** | Atendimento em até 12h úteis para erros críticos |
+
+---
+
 ### Serviço Enviar Mensagem
 
 #### Enviar Mensagem - Descrição
