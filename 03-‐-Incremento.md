@@ -425,9 +425,9 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 #### Validar Informações - Descrição
 | Descrição | |
 |--|--|
-| Domínio | Produtos Químicos |
-| Taxonomia | Serviço Utilitário |
-| Operações | + Validar os dados de cadastro do gestor <br>+ Validar os dados de login do gestor <br>+ Validar os dados de cadastro do funcionário <br>+ Validar os dados de login do funcionário |
+| **Domínio** | Produtos Químicos |
+| **Taxonomia** | Serviço Utilitário |
+| **Operações** | + Validar os dados de cadastro do gestor <br>+ Validar os dados de login do gestor <br>+ Validar os dados de cadastro do funcionário <br>+ Validar os dados de login do funcionário |
 
 #### Validar Informações - Esquema de Mensagens
 
@@ -440,33 +440,33 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 | << Interface Serviço >><br>Validar Informações |
 |--|
-| + Validar Informações<br> **input** : gestor: DadosAuthGestor<br> **output** : mensagem: EnviarMensagem|
+| + Validar Informações<br> **input:** gestor: DadosAuthGestor<br> **output:** mensagem: EnviarMensagem|
 
 #### Validar Informações - Políticas de Serviço
 | Política | Como |
 |--|--|
-| Autenticação | Acarear os dados de input com os registrados no banco de dados |
-| Autorização | Não Possui |
-| Criptografia | Não Possui |
-| Limites de Uso | Limitado pela segurança do usuário|
+| **Autenticação** | Acarear os dados de input com os registrados no banco de dados |
+| **Autorização** | Não Possui |
+| **Criptografia** | Não Possui |
+| **Limites de Uso** | Limitado pela segurança do usuário|
 
 #### Validar Informações - Service Level Agreements
 | SLA| Como |
 |--|--|
-| Disponibilidade | 99,9% do tempo mensal |
-| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
-| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
-| Capacidade de processamento | 10 requisições/s |
-| Suporte Técnico | Resposta em até 24h úteis |
+| **Disponibilidade** | 99,9% do tempo mensal |
+| **Tempo de resposta** | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| **Taxa de sucesso** | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| **Capacidade de processamento** | 10 requisições/s |
+| **Suporte Técnico** | Resposta em até 24h úteis |
 ---
 ### Serviço Enviar Mensagem
 
 #### Enviar Mensagem - Descrição
 | Descrição | |
 |--|--|
-| Domínio | Produtos Químicos |
-| Taxonomia | Serviço Utilitário |
-| Operações | + Exibir mensagem de Sucesso do Cadastro <br>+ Exibir Mensagem de Erro do Cadastro<br>+ Exibir Mensagem de Sucesso do Login<br>+ Exibir Mensagem de Erro de Login<br>+ Exibir Mensagem de Sucesso de Cadastro de Nova FISPQ<br>+ Exibir Mensagem de Erro de Cadastro de Nova FISPQ|
+| **Domínio** | Produtos Químicos |
+| **Taxonomia** | Serviço Utilitário |
+| **Operações** | + Exibir mensagem de Sucesso do Cadastro <br>+ Exibir Mensagem de Erro do Cadastro<br>+ Exibir Mensagem de Sucesso do Login<br>+ Exibir Mensagem de Erro de Login<br>+ Exibir Mensagem de Sucesso de Cadastro de Nova FISPQ<br>+ Exibir Mensagem de Erro de Cadastro de Nova FISPQ|
 
 #### Enviar Mensagen - Esquema de Mensagens
 
@@ -479,24 +479,24 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 | << Interface Serviço >><br>Enviar Mensagem |
 |--|
-| + Enviar Mensagem<br>**output:** Mensagem: string |
+| + Enviar Mensagem<br>**input:** Nenhuma <br> **output:** Mensagem: string |
 
 #### Enviar Mensagem - Políticas de Serviço
 | Política | Como |
 |--|--|
-| Autenticação | Não Possui |
-| Autorização | Não Possui |
-| Criptografia | Não Possui  |
-| Limites de Uso | Não Possui |
+| **Autenticação** | Não Possui |
+| **Autorização** | Não Possui |
+| **Criptografia** | Não Possui  |
+| **Limites de Uso** | Não Possui |
 
 #### Enviar Mensagem - Service Level Agreements
 | SLA | Como |
 |--|--|
-| Disponibilidade | 99,9% do tempo mensal |
-| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
-| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
-| Capacidade de processamento | 10 requisições/s |
-| Suporte Técnico | Resposta em até 24h úteis |
+| **Disponibilidade** | 99,9% do tempo mensal |
+| **Tempo de resposta** | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| **Taxa de sucesso** | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| **Capacidade de processamento** | 10 requisições/s |
+| **Suporte Técnico** | Resposta em até 24h úteis |
 
 
 
