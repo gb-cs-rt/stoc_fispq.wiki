@@ -184,7 +184,7 @@
 | << Serviço: Gestor >> |
 |--|
 | + Buscar dados de cadastro do gestor |
-| + Coletar dados de login do gestor |
+| + Buscar dados de login do gestor |
 | + Inserir gestor |
 
 ---
@@ -193,7 +193,7 @@
 | << Serviço: Funcionário >> |
 |--|
 | + Buscar dados de cadastro do funcionário |
-| + Coletar dados de login do funcionário |
+| + Buscar dados de login do funcionário |
 | + Buscar funcionário |
 | + Inserir funcionário |
 
