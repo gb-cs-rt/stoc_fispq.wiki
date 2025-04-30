@@ -265,20 +265,45 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 ### Serviço Gestor
 
-#### Descrição
-
+#### Gestor - Descrição
 | Descrição | |
 |--|--|
-| Domínio | | 
-| Taxonomia | |
-| Operações | |
+| Domínio | Produtos Químicos |
+| Taxonomia | Serviço Entidade |
+| Operações | + Buscar dados de cadastro do gestor<br>+ Buscar dados de login do gestor<br>+ Inserir gestor |
 
-#### Esquema de Mensagens
+#### Gestor - Esquema de Mensagens
 
 | << Mensagem >><br>DadosGestor |
 |--|
-| + Buscar dados de cadastro do gestor |
-| + Coletar dados de login do gestor |
-| + Inserir gestor |
+| - Nome: string |
+| - CPF: string |
+| - Email: string |
+| - Endereço: string |
+| - Senha: string |
+| - RegistroGestor: string |
 
+#### Gestor - Interface de Serviço
 
+| << Interface Serviço >><br>Gestor |
+|--|
+| + Buscar dados de cadastro do gestor<br>**input:** CPF: string<br>**output:** Nome: string; Email: string; Endereço: string; RegistroGestor: string |
+| + Buscar dados de login do gestor<br>**input:** Email: string<br>**output:** Senha: string |
+| + Inserir gestor<br>**input:** gestor:DadosGestor <br>**output:** sucesso: bool |
+
+#### Gestor - Políticas de Serviço
+| Política | Como |
+|--|--|
+| Autenticação | Multifatores via e-mail |
+| Autorização | Serviços do mesmo domínio |
+| Criptografia | Criptografia de Hash para senhas  |
+| Limites de Uso | Limitado pela disponibilidade do Banco de Dados |
+
+#### Gestor - Service Level Agreements
+| SLA| Como |
+|--|--|
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 10 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
