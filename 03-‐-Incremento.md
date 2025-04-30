@@ -375,8 +375,6 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | **Taxonomia** | Serviço Entidade |
 | **Operações** | + Buscar lista de produtos químicos<br>+ Buscar categorias da FISPQ<br>+ Buscar subcategorias da FISPQ<br>+ Buscar FISPQ pelo nome do produto<br>+ Inserir FISPQ no banco de dados |
 
----
-
 #### FISPQ - Esquema de Mensagens
 
 | << Mensagem >><br>ProdutoQuimico |
@@ -498,6 +496,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | **Capacidade de processamento** | 10 requisições/s |
 | **Suporte Técnico** | Resposta em até 24h úteis |
 
+---
 
 
 
