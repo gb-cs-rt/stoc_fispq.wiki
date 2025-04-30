@@ -426,7 +426,49 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | **Suporte Técnico** | Atendimento em até 12h úteis para erros críticos |
 
 ---
+### Serviço Validar Informações
 
+#### Validar Informações - Descrição
+| Descrição | |
+|--|--|
+| Domínio | Produtos Químicos |
+| Taxonomia | Serviço Utilitário |
+| Operações | + Validar os dados de cadastro do gestor <br>+ Validar os dados de login do gestor <br>+ Validar os dados de cadastro do funcionário <br>+ Validar os dados de login do funcionário |
+
+#### Validar Informações - Esquema de Mensagens
+
+| << Mensagem >> <br> ValidaInformações|
+|--|
+| - Nome: string |
+| - CPF: string |
+| - E-mail: string |
+| - Endereço: string |
+| - RegistroGestor: string |
+
+
+#### Validar Informações - Interface de Serviço
+
+| << Interface Serviço >><br>Validar Informações |
+|--|
+| + **input: gestor: DadosCadastroGestor **<br>**output: mensagem: Enviar Mensagem**|
+
+#### Validar Informações - Políticas de Serviço
+| Política | Como |
+|--|--|
+| Autenticação | Acarear os dados de input com os registrados no banco de dados |
+| Autorização | Não Possui |
+| Criptografia | Não Possui |
+| Limites de Uso | Limitado pela segurança do usuário|
+
+#### Validar Informações - Service Level Agreements
+| SLA| Como |
+|--|--|
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 10 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
+---
 ### Serviço Enviar Mensagem
 
 #### Enviar Mensagem - Descrição
@@ -465,3 +507,9 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
 | Capacidade de processamento | 10 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
+
+
+
+
+
+
