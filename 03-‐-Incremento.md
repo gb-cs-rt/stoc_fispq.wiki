@@ -265,7 +265,15 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 ### Serviço Gestor
 
-#### Gestor - Esquema de Mensagens
+#### Descrição
+
+| Descrição | |
+|--|--|
+| Domínio | | 
+| Taxonomia | |
+| Operações | |
+
+#### Esquema de Mensagens
 
 | << Mensagem >><br>DadosGestor |
 |--|
