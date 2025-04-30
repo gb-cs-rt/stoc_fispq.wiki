@@ -350,7 +350,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Criptografia | Não Possui  |
 | Limites de Uso | Não Possui |
 
-#### Gestor - Service Level Agreements
+#### Enviar Mensagem - Service Level Agreements
 | SLA| Como |
 |--|--|
 | Disponibilidade | 99,9% do tempo mensal |
