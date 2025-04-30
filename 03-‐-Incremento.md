@@ -439,18 +439,14 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 | << Mensagem >> <br> ValidaInformações|
 |--|
-| - Nome: string |
-| - CPF: string |
-| - E-mail: string |
-| - Endereço: string |
-| - RegistroGestor: string |
+| - AuthCorrect: bool |
 
 
 #### Validar Informações - Interface de Serviço
 
 | << Interface Serviço >><br>Validar Informações |
 |--|
-| + **input** : gestor: DadosCadastroGestor<br> **output** : mensagem: Enviar Mensagem|
+| + Validar Informações<br> **input** : gestor: DadosAuthGestor<br> **output** : mensagem: EnviarMensagem|
 
 #### Validar Informações - Políticas de Serviço
 | Política | Como |
