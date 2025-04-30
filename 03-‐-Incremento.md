@@ -450,7 +450,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 | << Interface Serviço >><br>Validar Informações |
 |--|
-| + **input: gestor: DadosCadastroGestor **<br>**output: mensagem: Enviar Mensagem**|
+| + **input**: gestor: DadosCadastroGestor **<br>**output: mensagem: Enviar Mensagem|
 
 #### Validar Informações - Políticas de Serviço
 | Política | Como |
