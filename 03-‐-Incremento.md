@@ -450,7 +450,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 | << Interface Serviço >><br>Validar Informações |
 |--|
-| + **input**: gestor: DadosCadastroGestor **<br>**output: mensagem: Enviar Mensagem|
+| + **input** : gestor: DadosCadastroGestor<br> **output** : mensagem: Enviar Mensagem|
 
 #### Validar Informações - Políticas de Serviço
 | Política | Como |
@@ -480,7 +480,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 #### Enviar Mensagen - Esquema de Mensagens
 
-| <<Enviar Mensagem >>|
+| << Enviar Mensagem >>|
 |--|
 | - Mensagem: string |
 
@@ -500,7 +500,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Limites de Uso | Não Possui |
 
 #### Enviar Mensagem - Service Level Agreements
-| SLA| Como |
+| SLA | Como |
 |--|--|
 | Disponibilidade | 99,9% do tempo mensal |
 | Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
