@@ -274,22 +274,26 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 #### Gestor - Esquema de Mensagens
 
-| << Mensagem >><br>DadosGestor |
+| << Mensagem >><br>DadosCadastroGestor |
 |--|
 | - Nome: string |
 | - CPF: string |
 | - Email: string |
 | - Endereço: string |
-| - Senha: string |
 | - RegistroGestor: string |
+
+| << Mensagem >><br>DadosAuthGestor |
+|--|
+| - Email: string |
+| - Senha: string |
 
 #### Gestor - Interface de Serviço
 
 | << Interface Serviço >><br>Gestor |
 |--|
-| + Buscar dados de cadastro do gestor<br>**input:** CPF: string<br>**output:** Nome: string; Email: string; Endereço: string; RegistroGestor: string |
-| + Buscar dados de login do gestor<br>**input:** Email: string<br>**output:** Senha: string |
-| + Inserir gestor<br>**input:** gestor:DadosGestor <br>**output:** sucesso: bool |
+| + Buscar dados de cadastro do gestor<br>**input:** CPF: string<br>**output:** gestor:DadosCadastroGestor |
+| + Buscar dados de login do gestor<br>**input:** Email: string<br>**output:** gestor:DadosAuthGestor |
+| + Inserir gestor<br>**input:** gestor:DadosCadastroGestor, gestor:DadosAuthGestor <br>**output:** sucesso: bool |
 
 #### Gestor - Políticas de Serviço
 | Política | Como |
