@@ -311,3 +311,50 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
 | Capacidade de processamento | 10 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
+
+
+
+
+
+
+
+
+
+### Serviço Enviar Mensagem
+
+#### Enviar Mensagem - Descrição
+| Descrição | |
+|--|--|
+| Domínio | Produtos Químicos |
+| Taxonomia | Serviço Utilitário |
+| Operações | + Exibir mensagem de Sucesso do Cadastro <br>+ Exibir Mensagem de Erro do Cadastro<br>+ Exibir Mensagem de Sucesso do Login<br>+ Exibir Mensagem de Erro de Login<br>+ Exibir Mensagem de Sucesso de Cadastro de Nova FISPQ<br>+ Exibir Mensagem de Erro de Cadastro de Nova FISPQ|
+
+#### Enviar Mensagen - Esquema de Mensagens
+
+| <<Enviar Mensagem >>|
+|--|
+| - Mensagem: string |
+
+
+#### Enviar Mensagem - Interface de Serviço
+
+| << Interface Serviço >><br>Enviar Mensagem |
+|--|
+| + Enviar Mensagem<br>**output:** Mensagem: string |
+
+#### Enviar Mensagem - Políticas de Serviço
+| Política | Como |
+|--|--|
+| Autenticação | Não Possui |
+| Autorização | Não Possui |
+| Criptografia | Não Possui  |
+| Limites de Uso | Não Possui |
+
+#### Gestor - Service Level Agreements
+| SLA| Como |
+|--|--|
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 10 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
