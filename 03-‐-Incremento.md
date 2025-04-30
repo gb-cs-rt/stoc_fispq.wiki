@@ -366,12 +366,6 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 ---
 
-# Fase de Design
-
-## Especificação de Contrato de Serviços
-
----
-
 ### Serviço FISPQ (Ficha de Informação de Segurança de Produto Químico)
 
 #### FISPQ - Descrição
