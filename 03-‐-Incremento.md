@@ -312,13 +312,59 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Capacidade de processamento | 10 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
 
+---
 
+### Serviço Funcionário
 
+#### Funcionário - Descrição
+| Descrição | |
+|--|--|
+| **Domínio** | Produtos Químicos |
+| **Taxonomia** | Serviço Entidade |
+| **Operações** | + Buscar dados de cadastro do funcionário<br>+ Buscar dados de login do funcionário<br>+ Buscar funcionário<br>+ Inserir funcionário |
 
+#### Funcionário - Esquema de Mensagens
 
+| << Mensagem >><br>DadosCadastroFuncionario |
+|--|
+| - Nome: string |
+| - CPF: string |
+| - Email: string |
+| - Setor: string |
+| - RegistroFuncionario: string |
 
+| << Mensagem >><br>DadosAuthFuncionario |
+|--|
+| - Email: string |
+| - Senha: string |
 
+#### Funcionário - Interface de Serviço
 
+| << Interface Serviço >><br>Funcionário |
+|--|
+| + Buscar dados de cadastro do funcionário<br>**input:** CPF: string<br>**output:** funcionario:DadosCadastroFuncionario |
+| + Buscar dados de login do funcionário<br>**input:** Email: string<br>**output:** funcionario:DadosAuthFuncionario |
+| + Buscar funcionário por nome<br>**input:** Nome: string<br>**output:** funcionario:DadosCadastroFuncionario |
+| + Inserir funcionário<br>**input:** funcionario:DadosCadastroFuncionario, funcionario:DadosAuthFuncionario <br>**output:** sucesso: bool |
+
+#### Funcionário - Políticas de Serviço
+| Política | Como |
+|--|--|
+| Autenticação | Multifatores via e-mail |
+| Autorização | Serviços do mesmo domínio |
+| Criptografia | Criptografia de Hash para senhas  |
+| Limites de Uso | Limitado pela disponibilidade do Banco de Dados |
+
+#### Funcionário - Service Level Agreements
+| SLA| Como |
+|--|--|
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 10 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
+
+---
 
 ### Serviço Enviar Mensagem
 
