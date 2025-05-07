@@ -491,6 +491,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Suporte Técnico | Resposta em até 24h úteis |
 
 ---
+
 ### Serviço Validar Informações
 
 #### Validar Informações - Descrição
@@ -498,38 +499,51 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 |--|--|
 | **Domínio** | Produtos Químicos |
 | **Taxonomia** | Serviço Utilitário |
-| **Operações** | + Validar os dados de cadastro do gestor <br>+ Validar os dados de login do gestor <br>+ Validar os dados de cadastro do funcionário <br>+ Validar os dados de login do funcionário |
+| **Operações** | + Validar dados de cadastro do gestor<br>+ Validar dados de login do gestor<br>+ Validar dados de cadastro do funcionário<br>+ Validar dados de login do funcionário |
+
+---
 
 #### Validar Informações - Esquema de Mensagens
 
-| << Mensagem >> <br> ValidaInformações|
+| << Mensagem >><br>ResultadoValidacao |
 |--|
-| - AuthCorrect: bool |
+| - É Válido: booleano |
+| - Motivo: texto |
 
+---
 
 #### Validar Informações - Interface de Serviço
 
-| << Interface Serviço >><br>Validar Informações |
+| << Interface Serviço >><br>ValidarInformacoes |
 |--|
-| + Validar Informações<br> **input:** gestor: DadosAuthGestor<br> **output:** mensagem: EnviarMensagem|
+| + Validar dados de cadastro do gestor<br>**input:** gestor:DadosCadastroGestor<br>**output:** resultado:ResultadoValidacao |
+| + Validar dados de login do gestor<br>**input:** gestor:DadosAuthGestor<br>**output:** resultado:ResultadoValidacao |
+| + Validar dados de cadastro do funcionário<br>**input:** funcionario:DadosCadastroFuncionario<br>**output:** resultado:ResultadoValidacao |
+| + Validar dados de login do funcionário<br>**input:** funcionario:DadosAuthFuncionario<br>**output:** resultado:ResultadoValidacao |
+
+---
 
 #### Validar Informações - Políticas de Serviço
 | Política | Como |
 |--|--|
-| **Autenticação** | Acarear os dados de input com os registrados no banco de dados |
-| **Autorização** | Não Possui |
-| **Criptografia** | Não Possui |
-| **Limites de Uso** | Limitado pela segurança do usuário|
+| **Autenticação** | Não aplicável |
+| **Autorização** | Apenas serviços internos do domínio podem invocar |
+| **Criptografia** | Criptografia de Hash para senhas |
+| **Limites de Uso** | 100 requisições/s |
+
+---
 
 #### Validar Informações - Service Level Agreements
-| SLA| Como |
+| SLA | Como |
 |--|--|
-| **Disponibilidade** | 99,9% do tempo mensal |
-| **Tempo de resposta** | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
-| **Taxa de sucesso** | Taxa de sucesso mínima de 99,5% para requisições válidas |
-| **Capacidade de processamento** | 10 requisições/s |
-| **Suporte Técnico** | Resposta em até 24h úteis |
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 100 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
+
 ---
+
 ### Serviço Enviar Mensagem
 
 #### Enviar Mensagem - Descrição
@@ -537,39 +551,58 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 |--|--|
 | **Domínio** | Produtos Químicos |
 | **Taxonomia** | Serviço Utilitário |
-| **Operações** | + Exibir mensagem de Sucesso do Cadastro <br>+ Exibir Mensagem de Erro do Cadastro<br>+ Exibir Mensagem de Sucesso do Login<br>+ Exibir Mensagem de Erro de Login<br>+ Exibir Mensagem de Sucesso de Cadastro de Nova FISPQ<br>+ Exibir Mensagem de Erro de Cadastro de Nova FISPQ|
+| **Operações** | + Exibir mensagem de sucesso do cadastro<br>+ Exibir mensagem de erro do cadastro<br>+ Exibir mensagem de sucesso do login<br>+ Exibir mensagem de erro do login<br>+ Exibir mensagem de erro no cadastro de nova FISPQ<br>+ Exibir mensagem de sucesso no cadastro de nova FISPQ |
 
-#### Enviar Mensagen - Esquema de Mensagens
+---
 
-| << Enviar Mensagem >>|
+#### Enviar Mensagem - Esquema de Mensagens
+
+| << Mensagem >><br>MensagemSistema |
 |--|
-| - Mensagem: string |
+| - Tipo: texto |
+| - Conteúdo: texto |
+| - Destinatário: texto |
+| - DataHora: data |
 
+| << Mensagem >><br>StatusMensagem |
+|--|
+| - Mensagem Enviada: booleano |
+| - Canal: texto |
+| - Código de Confirmação: texto |
+
+---
 
 #### Enviar Mensagem - Interface de Serviço
 
-| << Interface Serviço >><br>Enviar Mensagem |
+| << Interface Serviço >><br>EnviarMensagem |
 |--|
-| + Enviar Mensagem<br>**input:** Nenhuma <br> **output:** Mensagem: string |
+| + Exibir mensagem de sucesso do cadastro<br>**input:** mensagem:MensagemSistema<br>**output:** status:StatusMensagem |
+| + Exibir mensagem de erro do cadastro<br>**input:** mensagem:MensagemSistema<br>**output:** status:StatusMensagem |
+| + Exibir mensagem de sucesso do login<br>**input:** mensagem:MensagemSistema<br>**output:** status:StatusMensagem |
+| + Exibir mensagem de erro do login<br>**input:** mensagem:MensagemSistema<br>**output:** status:StatusMensagem |
+| + Exibir mensagem de erro no cadastro de nova FISPQ<br>**input:** mensagem:MensagemSistema<br>**output:** status:StatusMensagem |
+| + Exibir mensagem de sucesso no cadastro de nova FISPQ<br>**input:** mensagem:MensagemSistema<br>**output:** status:StatusMensagem |
+
+---
 
 #### Enviar Mensagem - Políticas de Serviço
 | Política | Como |
 |--|--|
-| **Autenticação** | Não Possui |
-| **Autorização** | Não Possui |
-| **Criptografia** | Não Possui  |
-| **Limites de Uso** | Não Possui |
+| **Autenticação** | Não aplicável |
+| **Autorização** | Chamado apenas por outros serviços do domínio |
+| **Criptografia** | Comunicação interna protegida por canal seguro |
+| **Limites de Uso** | Até 100 requisições por segundo |
+
+---
 
 #### Enviar Mensagem - Service Level Agreements
 | SLA | Como |
 |--|--|
-| **Disponibilidade** | 99,9% do tempo mensal |
-| **Tempo de resposta** | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
-| **Taxa de sucesso** | Taxa de sucesso mínima de 99,5% para requisições válidas |
-| **Capacidade de processamento** | 10 requisições/s |
-| **Suporte Técnico** | Resposta em até 24h úteis |
-
----
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 100 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
 
 
 
