@@ -485,9 +485,9 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | SLA | Como |
 |--|--|
 | Disponibilidade | 99,9% do tempo mensal |
-| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Tempo de resposta | Tempo médio de resposta para as operações principais deve estar entre 10s e 20s em 95% das chamadas. |
 | Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
-| Capacidade de processamento | 10 requisições/s |
+| Capacidade de processamento | 2 requisições/min |
 | Suporte Técnico | Resposta em até 24h úteis |
 
 ---
