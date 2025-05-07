@@ -1,4 +1,4 @@
-![LOGO STOC-FISPQ](https://github.com/gb-cs-rt/stoc_fispq/blob/main/imagens/Logo2.webp)
+![LOGO STOC-FISPQ](https://raw.githubusercontent.com/gb-cs-rt/stoc_fispq/refs/heads/main/imagens/Logo2.webp)
 
 # Software de Transcrição, Organização e Consulta de Fichas De Informação de Segurança de Produtos Químicos (FISPQs)
 
