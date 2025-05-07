@@ -356,7 +356,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Limites de Uso | Limitado pela disponibilidade do Banco de Dados |
 
 #### Funcionário - Service Level Agreements
-| SLA| Como |
+| SLA | Como |
 |--|--|
 | Disponibilidade | 99,9% do tempo mensal |
 | Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
@@ -375,6 +375,8 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | **Taxonomia** | Serviço Entidade |
 | **Operações** | + Buscar lista de produtos químicos<br>+ Buscar categorias da FISPQ<br>+ Buscar subcategorias da FISPQ<br>+ Buscar FISPQ pelo nome do produto<br>+ Inserir FISPQ no banco de dados |
 
+---
+
 #### FISPQ - Esquema de Mensagens
 
 | << Mensagem >><br>ProdutoQuimico |
@@ -390,15 +392,19 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | - Subcategorias: lista |
 | - Informações: lista de pares (seção, conteúdo) |
 
+---
+
 #### FISPQ - Interface de Serviço
 
 | << Interface Serviço >><br>FISPQ |
 |--|
-| + Buscar lista de produtos químicos<br>**entrada:** nenhuma<br>**saída:** lista de ProdutoQuimico |
-| + Buscar categorias da FISPQ<br>**entrada:** nenhuma<br>**saída:** lista de texto |
-| + Buscar subcategorias da FISPQ<br>**entrada:** nenhuma<br>**saída:** lista de texto |
-| + Buscar FISPQ pelo nome do produto<br>**entrada:** texto (nome do produto)<br>**saída:** DetalhesFISPQ |
-| + Inserir FISPQ no banco de dados<br>**entrada:** DetalhesFISPQ<br>**saída:** verdadeiro/falso |
+| + Buscar lista de produtos químicos<br>**input:** nenhum<br>**output:** lista de fispq:ProdutoQuimico |
+| + Buscar categorias da FISPQ<br>**input:** nenhum<br>**output:** Categorias: lista |
+| + Buscar subcategorias da FISPQ<br>**input:** nenhum<br>**output:** Subcategorias: lista |
+| + Buscar FISPQ pelo nome do produto<br>**input:** texto (nome do produto)<br>**output:** fispq:DetalhesFISPQ |
+| + Inserir FISPQ no banco de dados<br>**input:** fispq:DetalhesFISPQ, fispq:ProdutoQuimico<br>**output:** sucesso: bool |
+
+---
 
 #### FISPQ - Políticas de Serviço
 | Política | Como |
@@ -408,14 +414,81 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | **Criptografia** | Todos os dados são transmitidos com segurança (HTTPS) |
 | **Limites de Uso** | 50 requisições por minuto por usuário autenticado |
 
+---
+
 #### FISPQ - Service Level Agreements
 | SLA | Como |
 |--|--|
-| **Disponibilidade** | 99,9% do tempo mensal |
-| **Tempo de resposta** | Até 1000 ms em 95% das requisições |
-| **Taxa de sucesso** | 99,8% para operações válidas |
-| **Capacidade de processamento** | Suporte a 30 requisições simultâneas |
-| **Suporte Técnico** | Atendimento em até 12h úteis para erros críticos |
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 10 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
+
+---
+
+### Serviço Cadastrar Ficha (FISPQ)
+
+#### Cadastrar Ficha - Descrição
+| Descrição | |
+|--|--|
+| **Domínio** | Produtos Químicos |
+| **Taxonomia** | Serviço Tarefa |
+| **Operações** | + Coletar arquivo da FISPQ para cadastro<br>+ Coletar confirmação do arquivo da FISPQ<br>+ Transcrever FISPQ<br>+ Categorizar informações da FISPQ |
+
+---
+
+#### Cadastrar Ficha - Esquema de Mensagens
+
+| << Mensagem >><br>ArquivoFISPQ |
+|--|
+| - Nome do Arquivo: texto |
+| - Conteúdo em PDF: arquivo |
+| - Tipo de Produto: texto |
+
+| << Mensagem >><br>ConfirmacaoFISPQ |
+|--|
+| - Arquivo Validado: booleano |
+| - Observações: texto |
+
+| << Mensagem >><br>ResultadoProcessamento |
+|--|
+| - FISPQ Transcrita: texto |
+| - Categorias Detectadas: lista |
+| - Subcategorias Detectadas: lista |
+| - Informações Organizadas: lista de pares (seção, conteúdo) |
+
+---
+
+#### Cadastrar Ficha - Interface de Serviço
+
+| << Interface Serviço >><br>CadastrarFicha |
+|--|
+| + Coletar arquivo da FISPQ para cadastro<br>**input:** arquivo:ArquivoFISPQ<br>**output:** sucesso: bool |
+| + Coletar confirmação do arquivo da FISPQ<br>**input:** confirmacao:ConfirmacaoFISPQ<br>**output:** sucesso: bool |
+| + Transcrever FISPQ<br>**input:** arquivo:ArquivoFISPQ<br>**output:** FISPQ Transcrita: texto |
+| + Categorizar informações da FISPQ<br>**input:** FISPQ Transcrita: texto<br>**output:** resultado:ResultadoProcessamento |
+
+---
+
+#### Cadastrar Ficha - Políticas de Serviço
+| Política | Como |
+|--|--|
+| **Autenticação** | Exclusiva para gestores autenticados |
+| **Autorização** | Somente usuários com permissão de cadastro de FISPQs |
+| **Criptografia** | Dados sensíveis e arquivos trafegam por canal seguro (HTTPS) |
+| **Limites de Uso** | Até 20 fichas por hora por usuário, limitado também pelo tamanho do banco (mínimo previsto: 10.000 fichas) |
+
+---
+
+#### Cadastrar Ficha - Service Level Agreements
+| SLA | Como |
+|--|--|
+| Disponibilidade | 99,9% do tempo mensal |
+| Tempo de resposta | Tempo médio de resposta para as operações principais não deve ultrapassar 2000 ms em 95% das chamadas. |
+| Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
+| Capacidade de processamento | 10 requisições/s |
+| Suporte Técnico | Resposta em até 24h úteis |
 
 ---
 ### Serviço Validar Informações
