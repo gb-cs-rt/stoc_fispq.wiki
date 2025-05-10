@@ -247,7 +247,7 @@
 
 ### Camadas de Serviço
 
-![image](https://raw.githubusercontent.com/gb-cs-rt/stoc_fispq/refs/heads/main/imagens/CamadaDeServico.png)
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370582456758964234/CamadaDeServico.png?ex=682005e1&is=681eb461&hm=33af8fd06afc42639c4d80e2bda1a65418316603f860c3097156a0ccedd823d6&=&format=webp&quality=lossless&width=1477&height=864)
 
 ## Análise de Gap
 
