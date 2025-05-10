@@ -3,15 +3,15 @@
 ## Modelo de Processo As Is
 
 ### Consulta às FISPQ's
-![image](https://raw.githubusercontent.com/gb-cs-rt/stoc_fispq/refs/heads/main/modelagem_as_is/modelo_as_is.png)
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370582633116860416/modelo_as_is.png?ex=6820060b&is=681eb48b&hm=530f42417ebb03df9e4ae2edc0f87fc4a23d8c07b4f17a4b153035ec0eada795&=&format=webp&quality=lossless&width=1032&height=864)
 
 ## Modelos de Processo To Be
 
 ### Cadastro de Nova FISPQ
-![image](https://raw.githubusercontent.com/gb-cs-rt/stoc_fispq/refs/heads/main/modelagem_to_be/modelo_to_be_cadastro_ficha.png)
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370582634002124840/modelo_to_be_cadastro_ficha.png?ex=6820060c&is=681eb48c&hm=aab29f2305fc9210b11792e913c1401e2fffdda5f3353121fd07f8f620a1ef30&=&format=webp&quality=lossless&width=1768&height=371)
 
 ### Consulta às FISPQ's
-![image](https://raw.githubusercontent.com/gb-cs-rt/stoc_fispq/refs/heads/main/modelagem_to_be/modelo_to_be_consulta.png)
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370582634429939762/modelo_to_be_consulta.png?ex=6820060c&is=681eb48c&hm=5c6f4ec3fa210742f025a6e11753c14010daf7f3372235bc7326b0dbecda6712&=&format=webp&quality=lossless&width=1768&height=253)
 
 ## Detalhamento das tarefas do processo
 
@@ -23,7 +23,7 @@
 | Cadastrar nova FISPQ | FISPQ | - O gestor acessa a página inicial do sistema e seleciona a opção “Cadastrar nova FISPQ”.<br>- O gestor submete o arquivo da FISPQ ao sistema (PDF, imagem, etc.)<br>- O gestor pré-visualiza o arquivo submetido para confirmar a submissão da ficha correta.<br>- O gestor envia o formulário de cadastro de nova ficha. | Não há |
 
 ## Diagrama de Casos de Uso
-![image](https://github.com/gb-cs-rt/stoc_fispq/blob/main/imagens/diagrama_casos_de_uso.png)
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370582454951219220/diagrama_casos_de_uso.png?ex=682005e1&is=681eb461&hm=a6a5872ddc8497e50cab2d13cbf6ef67ea3377380624db3646359f174b76755c&=&format=webp&quality=lossless&width=485&height=863)
 
 ## Especificação dos Casos de Uso
 
