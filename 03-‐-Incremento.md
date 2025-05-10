@@ -312,6 +312,10 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Capacidade de processamento | 10 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
 
+### Diagrama de Realização
+
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370599977721663531/diagrama_realizacao_gestor.png?ex=68201633&is=681ec4b3&hm=14ce9abb6fa4a07bec11630d109c65636aca4341fe152fd6df2d19768668f4df&=&format=webp&quality=lossless&width=733&height=864)
+
 ---
 
 ### Serviço Funcionário
@@ -363,6 +367,10 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
 | Capacidade de processamento | 10 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
+
+### Diagrama de Realização
+
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370599977327263905/diagrama_realizacao_funcionario.png?ex=68201633&is=681ec4b3&hm=65b41383f815c9ba04a83fd2e87d647831619daaaefe61191f1e0d8c0b96ece9&=&format=webp&quality=lossless&width=971&height=864)
 
 ---
 
@@ -424,6 +432,10 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
 | Capacidade de processamento | 10 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
+
+### Diagrama de Realização
+
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370599976945717358/diagrama_realizacao_fispq.png?ex=68201633&is=681ec4b3&hm=f42e1a58f11c29ca022ab60ef7de1da95f5071d48eab3866f07653f8ec927134&=&format=webp&quality=lossless&width=1165&height=864)
 
 ---
 
@@ -490,6 +502,10 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Capacidade de processamento | 2 requisições/min |
 | Suporte Técnico | Resposta em até 24h úteis |
 
+### Diagrama de Realização
+
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370599976316698744/diagrama_realizacao_cadastrar-fispq.png?ex=68201632&is=681ec4b2&hm=8984513b5d66e5e5773e4684e57fb15b3d657f6f68b63029b793012365a78fb3&=&format=webp&quality=lossless&width=1149&height=864)
+
 ---
 
 ### Serviço Validar Informações
@@ -541,6 +557,10 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Taxa de sucesso | Taxa de sucesso mínima de 99,5% para requisições válidas |
 | Capacidade de processamento | 100 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
+
+### Diagrama de Realização
+
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370599978845863998/diagrama_realizacao_validar.png?ex=68201633&is=681ec4b3&hm=2eeb83005f447d932d1be340f643256dd8c1fa9fa1b8394efc08c931d0016422&=&format=webp&quality=lossless&width=1353&height=864)
 
 ---
 
@@ -604,7 +624,9 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | Capacidade de processamento | 100 requisições/s |
 | Suporte Técnico | Resposta em até 24h úteis |
 
+### Diagrama de Realização
 
+![image](https://media.discordapp.net/attachments/1289594653204811941/1370599978350678057/diagrama_realizacao_mensagem.png?ex=68201633&is=681ec4b3&hm=d2091d3584a56d9f53356b0d617c04d5cc8c1f1842637d7883b9db6f6d859c02&=&format=webp&quality=lossless&width=1394&height=864)
 
 
 
