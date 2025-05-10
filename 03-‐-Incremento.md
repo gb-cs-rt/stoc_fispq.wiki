@@ -401,7 +401,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 | + Buscar lista de produtos químicos<br>**input:** nenhum<br>**output:** lista de fispq:ProdutoQuimico |
 | + Buscar categorias da FISPQ<br>**input:** nenhum<br>**output:** categorias: lista |
 | + Buscar subcategorias da FISPQ<br>**input:** nenhum<br>**output:** subcategorias: lista |
-| + Buscar FISPQ pelo nome do produto<br>**input:** nomedoproduto: string (nome do produto)<br>**output:** fispq:DetalhesFISPQ |
+| + Buscar FISPQ pelo nome do produto<br>**input:** nome_produto: string<br>**output:** fispq:DetalhesFISPQ |
 | + Inserir FISPQ no banco de dados<br>**input:** fispq:DetalhesFISPQ, fispq:ProdutoQuimico<br>**output:** sucesso: bool |
 
 ---
