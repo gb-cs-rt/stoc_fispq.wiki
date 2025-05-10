@@ -1,2 +1,2 @@
 # Canvas
-![CANVAS STOC-FISPQ](https://github.com/gb-cs-rt/stoc_fispq/blob/main/imagens/CANVAS.PNG)
+![CANVAS STOC-FISPQ](https://media.discordapp.net/attachments/1289594653204811941/1370582454376595596/CANVAS.PNG?ex=682005e1&is=681eb461&hm=256d7080a80fcf1f90534fd545800e5e704e0b6f5bfda9a299c2efbe63411619&=&format=webp&quality=lossless)
