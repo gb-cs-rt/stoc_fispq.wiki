@@ -305,7 +305,7 @@
 | RISK02 | Empresa optar pelo método tradicional que já usam | Encerrar a proposta e redirecionar os esforços para novos clientes com maior aderência à inovação |
 
 # Cronograma
-![cronograma](https://github.com/gb-cs-rt/stoc_fispq/blob/main/imagens/cronograma.png?raw=true)
+![cronograma](https://media.discordapp.net/attachments/1289594653204811941/1370582454636773528/cronograma.png?ex=682005e1&is=681eb461&hm=bc3230d0366f53527378da3f15ac2a1135c01aa86f7cc79b321f734846d1031b&=&format=webp&quality=lossless&width=1768&height=471)
 
 # Quadro Kanban
-![kanban](https://github.com/gb-cs-rt/stoc_fispq/blob/main/imagens/kanban.png?raw=true)
+![kanban](https://media.discordapp.net/attachments/1289594653204811941/1370582455525965924/kanban.png?ex=682005e1&is=681eb461&hm=735440a60cfe1af59cc1d193df23225505c34600f6c96926acd5c599dbf539e2&=&format=webp&quality=lossless)
