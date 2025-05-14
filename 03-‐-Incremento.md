@@ -435,7 +435,7 @@ Com base na justificativa apresentada acima, todos os serviços candidatos se en
 
 ### Diagrama de Realização
 
-![image](https://media.discordapp.net/attachments/1289594653204811941/1370599976945717358/diagrama_realizacao_fispq.png?ex=68201633&is=681ec4b3&hm=f42e1a58f11c29ca022ab60ef7de1da95f5071d48eab3866f07653f8ec927134&=&format=webp&quality=lossless&width=1165&height=864)
+![image](https://cdn.discordapp.com/attachments/1289594653204811941/1370599976945717358/diagrama_realizacao_fispq.png?ex=682604f3&is=6824b373&hm=778871167fd8e9606b72f095b3ac7f92aa77c36185be710cf3ba0266c10d8531&amp)
 
 ---
 
