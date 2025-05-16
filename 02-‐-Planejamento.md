@@ -308,4 +308,4 @@
 ![cronograma](https://media.discordapp.net/attachments/1289594653204811941/1370582454636773528/cronograma.png?ex=682005e1&is=681eb461&hm=bc3230d0366f53527378da3f15ac2a1135c01aa86f7cc79b321f734846d1031b&=&format=webp&quality=lossless&width=1768&height=471)
 
 # Quadro Kanban
-![kanban](https://media.discordapp.net/attachments/1289594653204811941/1370582455525965924/kanban.png?ex=682005e1&is=681eb461&hm=735440a60cfe1af59cc1d193df23225505c34600f6c96926acd5c599dbf539e2&=&format=webp&quality=lossless)
+![kanban](https://cdn.discordapp.com/attachments/1289594653204811941/1370582455525965924/kanban.png?ex=68274621&is=6825f4a1&hm=2153fa335528a92744471b652962bebb032dd48a847db5f8553379d44a06e713&)
