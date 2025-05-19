@@ -89,15 +89,15 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | Funcionário, Gestor e FISPQ | 2 |
-|  |  | Total = 2 |
+| Média | FISPQ | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 | Simples | Ler FISPQ's do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-### Total = 9 pontos
+### Total = 8 pontos
 
 ---
 
@@ -115,15 +115,15 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | Funcionário, Gestor e FISPQ  | 2 |
-|  |  | Total = 2 |
+| Média | FISPQ  | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 | Simples | Recuperar FISPQ do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-### Total = 9 pontos
+### Total = 8 pontos
 
 ---
 
@@ -141,15 +141,15 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | Funcionário, Gestor e FISPQ | 2 |
-|  |  | Total = 2 |
+| Média | FISPQ | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 | Simples | Recuperar categoria de informação do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-### Total = 9 pontos
+### Total = 8 pontos
 
 ---
 
@@ -167,15 +167,15 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | Funcionário, Gestor e FISPQ | 2 |
-|  |  | Total = 2 |
+| Média | FISPQ | 1 |
+|  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
 |--|--|--|
 | Simples | Recuperar subcategoria de informação do Banco de Dados | 1 |
 |  |  | Total = 1 |
 
-### Total = 9 pontos
+### Total = 8 pontos
 
 ---
 
@@ -217,19 +217,19 @@
 |--|--|--|--|--|--|--|--|--|--|
 | UC01: Cadastrar-se | Média e Complexa | Simples | Média | Média | 10 | 1 | 10 | 18 | 5 |
 | UC02: Identificar-se | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 4,5 |
-| UC03: Visualizar lista de produtos químicos | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 4,5 |
-| UC04: Buscar por nome de produto químico | Média e Complexa | Simples | Simples | Simples | 9 | 1 | 9 | 18 | 4,5 |
-| UC05: Selecionar categoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 4,5 |
-| UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Média | Simples | 9 | 1 | 9 | 18 | 4,5 |
+| UC03: Visualizar lista de produtos químicos | Média e Complexa | Simples | Média | Simples | 8 | 1 | 8 | 18 | 4 |
+| UC04: Buscar por nome de produto químico | Média e Complexa | Simples | Simples | Simples | 8 | 1 | 8 | 18 | 4 |
+| UC05: Selecionar categoria de informação desejada | Média e Complexa | Simples | Simples | Simples | 8 | 1 | 8 | 18 | 4 |
+| UC06: Selecionar subcategoria de informação desejada | Média e Complexa | Simples | Simples | Simples | 8 | 1 | 8 | 18 | 4 |
 | UC07: Cadastrar nova FISPQ | Média e Complexa | Média | Média | Complexa | 12 | 1 | 12 | 18 | 6 |
-| Total PUC |  |  |  |  | |  |  |  | 33,5 |
+| Total PUC |  |  |  |  | |  |  |  | 31,5 |
 
 ## Estimativa de Prazo
 ### A produtividade média da empresa é de 20 horas/PUC
-### Total de PUCs: 33,5
+### Total de PUCs: 31,5
 #### (20% a mais de horas pelos riscos)
-### Total de horas utilizadas: (33,5 x 20) x 1,2 = 804h
-### Total de dias de desenvolvimento: (804 / 4) / 8 = 25,125 dias (arrendado para 25 dias, ou seja, 800h)
+### Total de horas utilizadas: (31,5 x 20) x 1,2 = 756h
+### Total de dias de desenvolvimento: (756 / 4) / 8 = 23,625 dias (arrendado para 25 dias, ou seja, 800h)
 #### - Equipe de 4 pessoas
 #### - Jornada de 8 horas diárias
 ---
