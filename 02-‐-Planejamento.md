@@ -89,7 +89,7 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | FISPQ | 1 |
+| Simples | FISPQ | 1 |
 |  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
@@ -115,7 +115,7 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | FISPQ  | 1 |
+| Simples | FISPQ  | 1 |
 |  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
@@ -167,7 +167,7 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | FISPQ | 1 |
+| Simples | FISPQ | 1 |
 |  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
@@ -193,7 +193,7 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média| Gestor e FISPQ | 2 |
+| Média | Gestor e FISPQ | 2 |
 |  |  | Total = 2 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
