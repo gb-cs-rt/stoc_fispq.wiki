@@ -141,7 +141,7 @@
 
 | Entidades | Descrição | Valor | 
 |--|--|--|
-| Média | FISPQ | 1 |
+| Simples | FISPQ | 1 |
 |  |  | Total = 1 |
 
 | Tipo de manipulação de dados | Descrição | Valor | 
